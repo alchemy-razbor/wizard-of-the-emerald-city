@@ -1,0 +1,4292 @@
+{
+  "bookId": "wizard-of-the-emerald-city",
+  "bookTitle": "Волшебник Изумрудного города",
+  "bookAuthor": "Александр Волков, 1939",
+  "totalDurationSec": 5769.44,
+  "defaultQuestionDurationSec": 12,
+  "chapters": [
+    {
+      "id": "ch00",
+      "number": 0,
+      "title": "Раздел 0. Об авторе и книге",
+      "shortTitle": "Об авторе и книге",
+      "duration": 287.36,
+      "audio": "media/chapters/ch00.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch00_001.webp",
+          "title": "Две книги и два языка на одном столе"
+        },
+        {
+          "time": 8.18,
+          "src": "media/slides/ch00_002.webp",
+          "title": "Письменный стол в Чикаго весной 1900 года"
+        },
+        {
+          "time": 16.76,
+          "src": "media/slides/ch00_003.webp",
+          "title": "Раскрытая рукопись предисловия"
+        },
+        {
+          "time": 22.84,
+          "src": "media/slides/ch00_004.webp",
+          "title": "Мрачные старые сказки с чудовищами"
+        },
+        {
+          "time": 32.04,
+          "src": "media/slides/ch00_005.webp",
+          "title": "Светлая дорога из жёлтого кирпича"
+        },
+        {
+          "time": 36.16,
+          "src": "media/slides/ch00_006.webp",
+          "title": "Радостные герои на солнечной дороге"
+        },
+        {
+          "time": 44.2,
+          "src": "media/slides/ch00_007.webp",
+          "title": "Светлая страница и надвигающаяся тень"
+        },
+        {
+          "time": 53.48,
+          "src": "media/slides/ch00_008.webp",
+          "title": "Герои на тёмной лесной тропе"
+        },
+        {
+          "time": 59.94,
+          "src": "media/slides/ch00_009.webp",
+          "title": "Книга Баума на московском столе 1930-х годов"
+        },
+        {
+          "time": 65.82,
+          "src": "media/slides/ch00_010.webp",
+          "title": "Кабинет преподавателя математики"
+        },
+        {
+          "time": 75.32,
+          "src": "media/slides/ch00_011.webp",
+          "title": "Словарь, тетрадь и книга под зелёной лампой"
+        },
+        {
+          "time": 80.98,
+          "src": "media/slides/ch00_012.webp",
+          "title": "Вечерний пересказ сказки сыновьям"
+        },
+        {
+          "time": 87.58,
+          "src": "media/slides/ch00_013.webp",
+          "title": "Новые приключения: замок Людоеда и наводнение"
+        },
+        {
+          "time": 96.08,
+          "src": "media/slides/ch00_014.webp",
+          "title": "Железный Дровосек под лесным дождём"
+        },
+        {
+          "time": 107.28,
+          "src": "media/slides/ch00_015.webp",
+          "title": "Отправка рукописи весной 1937 года"
+        },
+        {
+          "time": 113.94,
+          "src": "media/slides/ch00_016.webp",
+          "title": "Ответное письмо с поддержкой"
+        },
+        {
+          "time": 123.76,
+          "src": "media/slides/ch00_017.webp",
+          "title": "Дорога из открытой книги в волшебную страну"
+        },
+        {
+          "time": 127.56,
+          "src": "media/slides/ch00_018.webp",
+          "title": "Первое издание 1939 года с чёрно-белой графикой"
+        },
+        {
+          "time": 135.14,
+          "src": "media/slides/ch00_019.webp",
+          "title": "Диалог двух изданий на библиотечном столе"
+        },
+        {
+          "time": 139.94,
+          "src": "media/slides/ch00_020.webp",
+          "title": "Молчаливый пёсик Тотошка на тропинке"
+        },
+        {
+          "time": 145.1,
+          "src": "media/slides/ch00_021.webp",
+          "title": "Таинственный трон невидимого правителя"
+        },
+        {
+          "time": 155.4,
+          "src": "media/slides/ch00_022.webp",
+          "title": "Цветные краски и переиздание 1959 года"
+        },
+        {
+          "time": 164.4,
+          "src": "media/slides/ch00_023.webp",
+          "title": "Тотошка обретает дар речи"
+        },
+        {
+          "time": 170.2,
+          "src": "media/slides/ch00_024.webp",
+          "title": "Карта Волшебной страны и шесть томов цикла"
+        },
+        {
+          "time": 179.6,
+          "src": "media/slides/ch00_025.webp",
+          "title": "Читательский стол разных эпох"
+        },
+        {
+          "time": 185.28,
+          "src": "media/slides/ch00_026.webp",
+          "title": "Аллегория серебра, золота и зелёных купюр"
+        },
+        {
+          "time": 195.6,
+          "src": "media/slides/ch00_027.webp",
+          "title": "Друзья за общим созидательным трудом"
+        },
+        {
+          "time": 206.26,
+          "src": "media/slides/ch00_028.webp",
+          "title": "Порог между Канзасом и Волшебной страной"
+        },
+        {
+          "time": 211.1,
+          "src": "media/slides/ch00_029.webp",
+          "title": "Изумрудная обложка книги в луче света"
+        },
+        {
+          "time": 216.96,
+          "src": "media/slides/ch00_030.webp",
+          "title": "Сияющие башни Изумрудного города"
+        },
+        {
+          "time": 225.34,
+          "src": "media/slides/ch00_031.webp",
+          "title": "Загадочный волшебник и Изумрудный город"
+        },
+        {
+          "time": 231.04,
+          "src": "media/slides/ch00_032.webp",
+          "title": "Изумрудный город сквозь зелёные очки"
+        },
+        {
+          "time": 237.62,
+          "src": "media/slides/ch00_033.webp",
+          "title": "Маленький Гудвин за ширмой"
+        },
+        {
+          "time": 248.24,
+          "src": "media/slides/ch00_034.webp",
+          "title": "Дорога из жёлтого кирпича уходит в тёмный лес"
+        },
+        {
+          "time": 254.44,
+          "src": "media/slides/ch00_035.webp",
+          "title": "Тёмная сторона волшебной сказки"
+        },
+        {
+          "time": 265.0,
+          "src": "media/slides/ch00_036.webp",
+          "title": "Четверо путников перед грозовым горизонтом"
+        },
+        {
+          "time": 278.7,
+          "src": "media/slides/ch00_037.webp",
+          "title": "Канзасская степь и Элли на крыльце домика"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c01_s00_0",
+          "shortsCode": "Круг 1",
+          "time": 228.98,
+          "question": "Почему оба слова в названии книги оказываются обманом?",
+          "anchor": "Остановимся на секунду перед началом истории. Почему автор вынес в",
+          "shortSrc": "media/shorts/circle_01.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c02_s00_1",
+          "shortsCode": "Круг 2",
+          "time": 228.99,
+          "question": "Зачем сказка о волшебстве начинается с разговора о том, что волшебников нет?",
+          "anchor": "Остановимся на секунду перед началом истории. Почему автор вынес в",
+          "shortSrc": "media/shorts/circle_02.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c03_s00_2",
+          "shortsCode": "Круг 3",
+          "time": 263.92,
+          "question": "Почему «безопасная сказка для детей» оказалась жёсткой притчей о страхе и власти?",
+          "anchor": "Вот здесь стоит задуматься. Почему книга, задуманная просто для удовольствия",
+          "shortSrc": "media/shorts/circle_03.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "Раздел 1. Ураган",
+      "shortTitle": "Ураган",
+      "duration": 302.73,
+      "audio": "media/chapters/ch01.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch01_001.webp",
+          "title": "Маленькая Элли в канзасской степи"
+        },
+        {
+          "time": 5.7,
+          "src": "media/slides/ch01_002.webp",
+          "title": "Отец Джон в поле и мать Анна по хозяйству"
+        },
+        {
+          "time": 12.1,
+          "src": "media/slides/ch01_003.webp",
+          "title": "Деревянный фургон без колёс на земле"
+        },
+        {
+          "time": 17.3,
+          "src": "media/slides/ch01_004.webp",
+          "title": "Скромный быт внутри фургона"
+        },
+        {
+          "time": 22.8,
+          "src": "media/slides/ch01_005.webp",
+          "title": "Ураганный погреб у самой двери"
+        },
+        {
+          "time": 29.0,
+          "src": "media/slides/ch01_006.webp",
+          "title": "Степной ураган опрокидывает лёгкий домик"
+        },
+        {
+          "time": 34.4,
+          "src": "media/slides/ch01_007.webp",
+          "title": "Джон поднимает домик, Элли собирает посуду"
+        },
+        {
+          "time": 45.0,
+          "src": "media/slides/ch01_008.webp",
+          "title": "Элли смотрит на родную бескрайнюю степь"
+        },
+        {
+          "time": 55.0,
+          "src": "media/slides/ch01_009.webp",
+          "title": "Соседи и дедушка Рольф с ветряными мельницами"
+        },
+        {
+          "time": 65.2,
+          "src": "media/slides/ch01_010.webp",
+          "title": "Элли и весёлый чёрный пёсик Тотошка"
+        },
+        {
+          "time": 72.1,
+          "src": "media/slides/ch01_011.webp",
+          "title": "Отец Джон учит Элли читать и писать"
+        },
+        {
+          "time": 78.1,
+          "src": "media/slides/ch01_012.webp",
+          "title": "Элли читает сказку на крыльце, Анна стирает бельё"
+        },
+        {
+          "time": 84.5,
+          "src": "media/slides/ch01_013.webp",
+          "title": "Воображение Элли: волшебник ростом с башню"
+        },
+        {
+          "time": 93.5,
+          "src": "media/slides/ch01_014.webp",
+          "title": "Элли отрывается от книги и спрашивает мать"
+        },
+        {
+          "time": 109.3,
+          "src": "media/slides/ch01_015.webp",
+          "title": "Анна мягко качает головой"
+        },
+        {
+          "time": 118.9,
+          "src": "media/slides/ch01_016.webp",
+          "title": "Элли смешно морщит нос"
+        },
+        {
+          "time": 123.5,
+          "src": "media/slides/ch01_017.webp",
+          "title": "Фантазия Элли: маленькая королева и добрые волшебники"
+        },
+        {
+          "time": 135.2,
+          "src": "media/slides/ch01_018.webp",
+          "title": "Мечта: большой сладкий пряник под подушкой"
+        },
+        {
+          "time": 145.1,
+          "src": "media/slides/ch01_019.webp",
+          "title": "Элли смотрит на грубые поношенные башмаки"
+        },
+        {
+          "time": 153.3,
+          "src": "media/slides/ch01_020.webp",
+          "title": "Анна обнимает Элли и обещает ярмарку"
+        },
+        {
+          "time": 159.8,
+          "src": "media/slides/ch01_021.webp",
+          "title": "Мечта о ярмарке и новых лёгких туфельках"
+        },
+        {
+          "time": 180.2,
+          "src": "media/slides/ch01_022.webp",
+          "title": "Над степью начинают сгущаться тучи"
+        },
+        {
+          "time": 184.6,
+          "src": "media/slides/ch01_023.webp",
+          "title": "Угрюмая пещера злой Гингемы за горами"
+        },
+        {
+          "time": 195.0,
+          "src": "media/slides/ch01_024.webp",
+          "title": "Гингема варит зелье в закопчённом котле"
+        },
+        {
+          "time": 200.6,
+          "src": "media/slides/ch01_025.webp",
+          "title": "Гингема среди своих любимых лягушек, змей и сов"
+        },
+        {
+          "time": 210.2,
+          "src": "media/slides/ch01_026.webp",
+          "title": "Гингема разбрызгивает варево помелом снаружи пещеры"
+        },
+        {
+          "time": 216.1,
+          "src": "media/slides/ch01_027.webp",
+          "title": "Заклинание рождает чёрный смерч"
+        },
+        {
+          "time": 222.7,
+          "src": "media/slides/ch01_028.webp",
+          "title": "Ураган уносится с гор, не трогая лягушек и мышек"
+        },
+        {
+          "time": 230.4,
+          "src": "media/slides/ch01_029.webp",
+          "title": "Чёрное небо и пригнувшаяся пшеница в Канзасе"
+        },
+        {
+          "time": 238.0,
+          "src": "media/slides/ch01_030.webp",
+          "title": "Фермер Джон прибегает с поля и кричит про бурю"
+        },
+        {
+          "time": 244.4,
+          "src": "media/slides/ch01_031.webp",
+          "title": "Анна откидывает крышку погреба и зовёт Элли"
+        },
+        {
+          "time": 251.0,
+          "src": "media/slides/ch01_032.webp",
+          "title": "Перепуганный Тотошка забивается под кровать"
+        },
+        {
+          "time": 256.3,
+          "src": "media/slides/ch01_033.webp",
+          "title": "Элли бросается в фургон спасать Тотошку"
+        },
+        {
+          "time": 260.6,
+          "src": "media/slides/ch01_034.webp",
+          "title": "Вихрь подхватывает и уносит домик в тёмное небо"
+        },
+        {
+          "time": 269.8,
+          "src": "media/slides/ch01_035.webp",
+          "title": "Элли с Тотошкой в дверях летящего домика"
+        },
+        {
+          "time": 274.7,
+          "src": "media/slides/ch01_036.webp",
+          "title": "Осиротевшие Джон и Анна протягивают руки к небу"
+        },
+        {
+          "time": 280.3,
+          "src": "media/slides/ch01_037.webp",
+          "title": "Элли с Тотошкой засыпает внутри летящего домика"
+        },
+        {
+          "time": 288.3,
+          "src": "media/slides/ch01_038.webp",
+          "title": "Освещённый домик плывёт среди грозовых облаков"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c02_s01_0",
+          "shortsCode": "Круг 2",
+          "time": 160.71,
+          "question": "Зачем сказка о волшебстве начинается с разговора о том, что волшебников нет?",
+          "anchor": "Запомним эти слова о туфельках и о ярмарке — они",
+          "shortSrc": "media/shorts/circle_02.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c04_s01_1",
+          "shortsCode": "Круг 4",
+          "time": 288.93,
+          "question": "Почему чудо начинается с поступка, которого не предсказала даже волшебная книга?",
+          "anchor": "Вот здесь стоит остановиться. Все разумные люди во время урагана",
+          "shortSrc": "media/shorts/circle_04.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "Раздел 2. Страна Жевунов",
+      "shortTitle": "Страна Жевунов",
+      "duration": 319.46,
+      "audio": "media/chapters/ch02.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch02_001.webp",
+          "title": "Тотошка будит Элли в домике"
+        },
+        {
+          "time": 4.34,
+          "src": "media/slides/ch02_002.webp",
+          "title": "Яркое солнце в окне неподвижного домика"
+        },
+        {
+          "time": 8.66,
+          "src": "media/slides/ch02_003.webp",
+          "title": "Элли распахивает дверь и замирает"
+        },
+        {
+          "time": 11.8,
+          "src": "media/slides/ch02_004.webp",
+          "title": "Цветущая лужайка Страны Жевунов"
+        },
+        {
+          "time": 20.88,
+          "src": "media/slides/ch02_005.webp",
+          "title": "Маленькие Жевуны в голубых кафтанах"
+        },
+        {
+          "time": 32.18,
+          "src": "media/slides/ch02_006.webp",
+          "title": "Забавные Жевуны шевелят челюстями"
+        },
+        {
+          "time": 35.74,
+          "src": "media/slides/ch02_007.webp",
+          "title": "Добрая волшебница Виллина выходит вперёд"
+        },
+        {
+          "time": 44.24,
+          "src": "media/slides/ch02_008.webp",
+          "title": "Рассказ о злом замысле Гингемы"
+        },
+        {
+          "time": 48.72,
+          "src": "media/slides/ch02_009.webp",
+          "title": "Виллина усмиряет ураган и направляет домик на Гингему"
+        },
+        {
+          "time": 56.46,
+          "src": "media/slides/ch02_010.webp",
+          "title": "Изумлённая Элли: «Я никого не убивала»"
+        },
+        {
+          "time": 61.82,
+          "src": "media/slides/ch02_011.webp",
+          "title": "Виллина спокойно утешает Элли"
+        },
+        {
+          "time": 69.38,
+          "src": "media/slides/ch02_012.webp",
+          "title": "Смущённое признание Элли о собачке"
+        },
+        {
+          "time": 79.18,
+          "src": "media/slides/ch02_013.webp",
+          "title": "Огорчённая и удивлённая Виллина"
+        },
+        {
+          "time": 87.04,
+          "src": "media/slides/ch02_014.webp",
+          "title": "Виллина указывает на Тотошку"
+        },
+        {
+          "time": 92.08,
+          "src": "media/slides/ch02_015.webp",
+          "title": "Тотошка неожиданно заговорил человеческим голосом"
+        },
+        {
+          "time": 98.86,
+          "src": "media/slides/ch02_016.webp",
+          "title": "Элли в изумлении от говорящего Тотошки"
+        },
+        {
+          "time": 103.5,
+          "src": "media/slides/ch02_017.webp",
+          "title": "Великая пустыня и непроходимые горы вокруг страны"
+        },
+        {
+          "time": 111.58,
+          "src": "media/slides/ch02_018.webp",
+          "title": "Элли плачет, и Жевуны снимают шляпы"
+        },
+        {
+          "time": 118.4,
+          "src": "media/slides/ch02_019.webp",
+          "title": "Крошечная книжка Виллины вырастает в огромный том"
+        },
+        {
+          "time": 130.22,
+          "src": "media/slides/ch02_020.webp",
+          "title": "Сияющие страницы волшебной книги"
+        },
+        {
+          "time": 137.84,
+          "src": "media/slides/ch02_021.webp",
+          "title": "Виллина читает пророчество о Гудвине"
+        },
+        {
+          "time": 146.84,
+          "src": "media/slides/ch02_022.webp",
+          "title": "Видение трёх будущих друзей и их желаний"
+        },
+        {
+          "time": 155.79,
+          "src": "media/slides/ch02_023.webp",
+          "title": "Таинственный Изумрудный город в центре страны"
+        },
+        {
+          "time": 165.64,
+          "src": "media/slides/ch02_024.webp",
+          "title": "Виллина указывает дорогу и исчезает в вихре"
+        },
+        {
+          "time": 173.14,
+          "src": "media/slides/ch02_025.webp",
+          "title": "Элли обнимает Тотошку в тихой долине"
+        },
+        {
+          "time": 185.74,
+          "src": "media/slides/ch02_026.webp",
+          "title": "Взгляд на далёкую дорогу из жёлтого кирпича"
+        },
+        {
+          "time": 198.44,
+          "src": "media/slides/ch02_027.webp",
+          "title": "Старшина Жевунов низко кланяется Элли"
+        },
+        {
+          "time": 209.96,
+          "src": "media/slides/ch02_028.webp",
+          "title": "Элли возражает, но старшина не верит"
+        },
+        {
+          "time": 218.56,
+          "src": "media/slides/ch02_029.webp",
+          "title": "Жевуны просят Элли стать их повелительницей"
+        },
+        {
+          "time": 233.78,
+          "src": "media/slides/ch02_030.webp",
+          "title": "Элли отказывается и спрашивает о желаниях"
+        },
+        {
+          "time": 240.0,
+          "src": "media/slides/ch02_031.webp",
+          "title": "«У нас больше нет желаний!»"
+        },
+        {
+          "time": 250.84,
+          "src": "media/slides/ch02_032.webp",
+          "title": "Жевуны под открытым небом свободы"
+        },
+        {
+          "time": 269.34,
+          "src": "media/slides/ch02_033.webp",
+          "title": "Задумчивая Элли у стены своего домика"
+        },
+        {
+          "time": 279.24,
+          "src": "media/slides/ch02_034.webp",
+          "title": "Тотошка приносит серебряные башмачки"
+        },
+        {
+          "time": 288.2,
+          "src": "media/slides/ch02_035.webp",
+          "title": "Серебряные башмачки пришлись Элли точно по ноге"
+        },
+        {
+          "time": 295.92,
+          "src": "media/slides/ch02_036.webp",
+          "title": "Элли закрывает фургон и выходит на дорогу"
+        },
+        {
+          "time": 305.72,
+          "src": "media/slides/ch02_037.webp",
+          "title": "Вечерний пир и предостережение Према Кокуса"
+        },
+        {
+          "time": 316.14,
+          "src": "media/slides/ch02_038.webp",
+          "title": "Утром Элли снова отправляется в путь"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c04_s02_0",
+          "shortsCode": "Круг 4",
+          "time": 172.38,
+          "question": "Почему чудо начинается с поступка, которого не предсказала даже волшебная книга?",
+          "anchor": "Остановимся на секунду. Почему даже всезнающая волшебная книга Виллины ошиблась",
+          "shortSrc": "media/shorts/circle_04.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c09_s02_1",
+          "shortsCode": "Круг 9",
+          "time": 172.39,
+          "question": "Является ли дружба в пути сделкой — и когда другой перестаёт быть средством?",
+          "anchor": "Остановимся на секунду. Почему даже всезнающая волшебная книга Виллины ошиблась",
+          "shortSrc": "media/shorts/circle_09.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c05_s02_2",
+          "shortsCode": "Круг 5",
+          "time": 249.72,
+          "question": "Почему Жевуны после освобождения сразу просят Элли стать их новой повелительницей?",
+          "anchor": "Задумаемся на минуту. Почему люди, только что освободившись от тирана,",
+          "shortSrc": "media/shorts/circle_05.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c13_s02_3",
+          "shortsCode": "Круг 13",
+          "time": 249.73,
+          "question": "Почему добрая Элли убивает двух волшебниц подряд и не считает себя виновной?",
+          "anchor": "Задумаемся на минуту. Почему люди, только что освободившись от тирана,",
+          "shortSrc": "media/shorts/circle_13.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "title": "Раздел 3. Страшила",
+      "shortTitle": "Страшила",
+      "duration": 328.13,
+      "audio": "media/chapters/ch03.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch03_001.webp",
+          "title": "Элли отдыхает у голубой изгороди"
+        },
+        {
+          "time": 7.94,
+          "src": "media/slides/ch03_002.webp",
+          "title": "Соломенное чучело на высоком шесте"
+        },
+        {
+          "time": 16.42,
+          "src": "media/slides/ch03_003.webp",
+          "title": "Голова из мешочка с нарисованными глазами"
+        },
+        {
+          "time": 22.24,
+          "src": "media/slides/ch03_004.webp",
+          "title": "Чучело подмигивает правым глазом и кивает"
+        },
+        {
+          "time": 27.24,
+          "src": "media/slides/ch03_005.webp",
+          "title": "Испуганная Элли и лающий Тотошка у изгороди"
+        },
+        {
+          "time": 33.66,
+          "src": "media/slides/ch03_006.webp",
+          "title": "Чучело вежливо здоровается и путает слова"
+        },
+        {
+          "time": 40.58,
+          "src": "media/slides/ch03_007.webp",
+          "title": "Страшила смеётся над своей оговоркой про кол"
+        },
+        {
+          "time": 49.08,
+          "src": "media/slides/ch03_008.webp",
+          "title": "Скучно торчать на шесте среди нахальных ворон"
+        },
+        {
+          "time": 56.34,
+          "src": "media/slides/ch03_009.webp",
+          "title": "Элли наклоняет шест и снимает чучело"
+        },
+        {
+          "time": 59.82,
+          "src": "media/slides/ch03_010.webp",
+          "title": "Страшила расправляет кафтан и представляется"
+        },
+        {
+          "time": 65.92,
+          "src": "media/slides/ch03_011.webp",
+          "title": "Страшила вежливо жмёт лапу возмущённому Тотошке"
+        },
+        {
+          "time": 69.16,
+          "src": "media/slides/ch03_012.webp",
+          "title": "Страшила смущённо поправляет обрадованную Элли"
+        },
+        {
+          "time": 75.4,
+          "src": "media/slides/ch03_013.webp",
+          "title": "Заветное желание Страшилы — получить мозги"
+        },
+        {
+          "time": 82.7,
+          "src": "media/slides/ch03_014.webp",
+          "title": "Элли спрашивает, кто рассказал о мозгах"
+        },
+        {
+          "time": 91.32,
+          "src": "media/slides/ch03_015.webp",
+          "title": "Взъерошенная ворона клюёт Страшилу в щёку"
+        },
+        {
+          "time": 100.92,
+          "src": "media/slides/ch03_016.webp",
+          "title": "Страшила впервые заговорил и сбросил ворону"
+        },
+        {
+          "time": 112.06,
+          "src": "media/slides/ch03_017.webp",
+          "title": "Насмешливая ворона на изгороди"
+        },
+        {
+          "time": 118.1,
+          "src": "media/slides/ch03_018.webp",
+          "title": "Ворона поучает Страшилу о ценности мозгов"
+        },
+        {
+          "time": 127.06,
+          "src": "media/slides/ch03_019.webp",
+          "title": "Ворона с хохотом улетает в небо"
+        },
+        {
+          "time": 134.62,
+          "src": "media/slides/ch03_020.webp",
+          "title": "Элли зовёт Страшилу в Изумрудный город"
+        },
+        {
+          "time": 141.6,
+          "src": "media/slides/ch03_021.webp",
+          "title": "Обрадованный Страшила соглашается идти вместе"
+        },
+        {
+          "time": 148.66,
+          "src": "media/slides/ch03_022.webp",
+          "title": "Страшила не хочет прослыть глупцом"
+        },
+        {
+          "time": 155.66,
+          "src": "media/slides/ch03_023.webp",
+          "title": "Секрет Страшилы: страх перед горящей спичкой"
+        },
+        {
+          "time": 162.42,
+          "src": "media/slides/ch03_024.webp",
+          "title": "Страшила весело падает в дорожную яму"
+        },
+        {
+          "time": 169.88,
+          "src": "media/slides/ch03_025.webp",
+          "title": "Элли находит для Страшилы ветку-трость"
+        },
+        {
+          "time": 174.68,
+          "src": "media/slides/ch03_026.webp",
+          "title": "Привал у ручейка"
+        },
+        {
+          "time": 180.78,
+          "src": "media/slides/ch03_027.webp",
+          "title": "Рассказ Элли о пыльной канзасской степи"
+        },
+        {
+          "time": 189.02,
+          "src": "media/slides/ch03_028.webp",
+          "title": "Удивлённый Страшила не понимает тоски по Канзасу"
+        },
+        {
+          "time": 197.1,
+          "src": "media/slides/ch03_029.webp",
+          "title": "Элли горячо отвечает: «Дома всегда лучше»"
+        },
+        {
+          "time": 203.9,
+          "src": "media/slides/ch03_030.webp",
+          "title": "Лукавая улыбка Страшилы"
+        },
+        {
+          "time": 211.46,
+          "src": "media/slides/ch03_031.webp",
+          "title": "«Где же мой дом?»"
+        },
+        {
+          "time": 222.72,
+          "src": "media/slides/ch03_032.webp",
+          "title": "Растерянная Элли молчит"
+        },
+        {
+          "time": 227.84,
+          "src": "media/slides/ch03_033.webp",
+          "title": "Тихая пауза на берегу ручейка"
+        },
+        {
+          "time": 237.66,
+          "src": "media/slides/ch03_034.webp",
+          "title": "Отражение Страшилы в прозрачном ручье"
+        },
+        {
+          "time": 250.26,
+          "src": "media/slides/ch03_035.webp",
+          "title": "Воспоминание: хозяин рисует лицо Страшиле"
+        },
+        {
+          "time": 256.8,
+          "src": "media/slides/ch03_036.webp",
+          "title": "Страшилу оставляют одного на пшеничном поле"
+        },
+        {
+          "time": 265.3,
+          "src": "media/slides/ch03_037.webp",
+          "title": "Тёмный лес и маленькая хижина справа"
+        },
+        {
+          "time": 272.88,
+          "src": "media/slides/ch03_038.webp",
+          "title": "Элли спит на мху, Страшила стережёт на пороге"
+        },
+        {
+          "time": 282.7,
+          "src": "media/slides/ch03_039.webp",
+          "title": "Страшила прогоняет прутиком ночного барсука"
+        },
+        {
+          "time": 293.66,
+          "src": "media/slides/ch03_040.webp",
+          "title": "Терпеливое дежурство до самого утра"
+        },
+        {
+          "time": 302.56,
+          "src": "media/slides/ch03_041.webp",
+          "title": "Пустой шест в поле и новый путь вдвоём"
+        },
+        {
+          "time": 313.08,
+          "src": "media/slides/ch03_042.webp",
+          "title": "Путники выходят в утренний лес"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c07_s03_0",
+          "shortsCode": "Круг 7",
+          "time": 228.01,
+          "question": "Почему спутники верят, что у них нет того, чем они пользуются с первой минуты?",
+          "anchor": "Остановимся на минуту. Только вчера сделанное чучело «без мозгов» задаёт",
+          "shortSrc": "media/shorts/circle_07.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c06_s03_1",
+          "shortsCode": "Круг 6",
+          "time": 302.97,
+          "question": "Почему Страшила, Дровосек и Лев — это один человек, разобранный на три части?",
+          "anchor": "Отметим себе ещё одну деталь. Страшила висел на колу, не",
+          "shortSrc": "media/shorts/circle_06.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch04",
+      "number": 4,
+      "title": "Раздел 4. Железный Дровосек",
+      "shortTitle": "Железный Дровосек",
+      "duration": 331.34,
+      "audio": "media/chapters/ch04.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch04_001.webp",
+          "title": "Утреннее умывание и завтрак у ручейка"
+        },
+        {
+          "time": 5.42,
+          "src": "media/slides/ch04_002.webp",
+          "title": "Страшила дивится неудобству быть из плоти и костей"
+        },
+        {
+          "time": 11.88,
+          "src": "media/slides/ch04_003.webp",
+          "title": "Страшила вздыхает о человеческих мозгах"
+        },
+        {
+          "time": 21.16,
+          "src": "media/slides/ch04_004.webp",
+          "title": "Жалобный стон в лесной чаще"
+        },
+        {
+          "time": 28.82,
+          "src": "media/slides/ch04_005.webp",
+          "title": "Железный человек с поднятым топором"
+        },
+        {
+          "time": 36.42,
+          "src": "media/slides/ch04_006.webp",
+          "title": "Шарниры, железный галстук и медная воронка"
+        },
+        {
+          "time": 44.88,
+          "src": "media/slides/ch04_007.webp",
+          "title": "Тотошка пытается укусить железную ногу"
+        },
+        {
+          "time": 51.5,
+          "src": "media/slides/ch04_008.webp",
+          "title": "Заржавевшие под дождём суставы"
+        },
+        {
+          "time": 57.34,
+          "src": "media/slides/ch04_009.webp",
+          "title": "Элли бежит за маслёнкой, Страшила беседует с Дровосеком"
+        },
+        {
+          "time": 64.34,
+          "src": "media/slides/ch04_010.webp",
+          "title": "Страшила гордо берётся показать умение считать"
+        },
+        {
+          "time": 71.38,
+          "src": "media/slides/ch04_011.webp",
+          "title": "Счёт Страшилы до трёх"
+        },
+        {
+          "time": 81.92,
+          "src": "media/slides/ch04_012.webp",
+          "title": "Изумлённое молчание Железного Дровосека"
+        },
+        {
+          "time": 85.3,
+          "src": "media/slides/ch04_013.webp",
+          "title": "Элли смазывает шарниры, Страшила разрабатывает суставы"
+        },
+        {
+          "time": 92.34,
+          "src": "media/slides/ch04_014.webp",
+          "title": "Освобождённый Дровосек благодарит спасителей"
+        },
+        {
+          "time": 102.2,
+          "src": "media/slides/ch04_015.webp",
+          "title": "Дровосек расспрашивает путников о пути к Гудвину"
+        },
+        {
+          "time": 108.14,
+          "src": "media/slides/ch04_016.webp",
+          "title": "Желания Элли и Страшилы"
+        },
+        {
+          "time": 114.37,
+          "src": "media/slides/ch04_017.webp",
+          "title": "Тотошка выступает вперёд"
+        },
+        {
+          "time": 126.48,
+          "src": "media/slides/ch04_018.webp",
+          "title": "«Я иду просто потому, что люблю Элли!»"
+        },
+        {
+          "time": 133.82,
+          "src": "media/slides/ch04_019.webp",
+          "title": "Компания путников и бескорыстный пёсик"
+        },
+        {
+          "time": 141.1,
+          "src": "media/slides/ch04_020.webp",
+          "title": "Свободный взгляд маленького защитника"
+        },
+        {
+          "time": 150.0,
+          "src": "media/slides/ch04_021.webp",
+          "title": "Заветное желание Дровосека — получить сердце"
+        },
+        {
+          "time": 158.52,
+          "src": "media/slides/ch04_022.webp",
+          "title": "Элли радуется: «Теперь вас двое!»"
+        },
+        {
+          "time": 165.14,
+          "src": "media/slides/ch04_023.webp",
+          "title": "Элли ведёт счёт чужим желаниям"
+        },
+        {
+          "time": 171.66,
+          "src": "media/slides/ch04_024.webp",
+          "title": "Граница между сделкой и дружбой"
+        },
+        {
+          "time": 180.52,
+          "src": "media/slides/ch04_025.webp",
+          "title": "Маслёнка в корзинке Элли и выход на дорогу"
+        },
+        {
+          "time": 189.2,
+          "src": "media/slides/ch04_026.webp",
+          "title": "Дровосек расчищает путь и дарит Страшиле трость"
+        },
+        {
+          "time": 196.12,
+          "src": "media/slides/ch04_027.webp",
+          "title": "Страшила снова падает в яму"
+        },
+        {
+          "time": 202.1,
+          "src": "media/slides/ch04_028.webp",
+          "title": "Дровосек начинает рассказ о своей судьбе"
+        },
+        {
+          "time": 211.26,
+          "src": "media/slides/ch04_029.webp",
+          "title": "Воспоминание: юный дровосек и его невеста"
+        },
+        {
+          "time": 217.98,
+          "src": "media/slides/ch04_030.webp",
+          "title": "Злая тётка подкупает Гингему корзиной пиявок"
+        },
+        {
+          "time": 228.98,
+          "src": "media/slides/ch04_031.webp",
+          "title": "Гингема заколдовывает топор дровосека"
+        },
+        {
+          "time": 232.52,
+          "src": "media/slides/ch04_032.webp",
+          "title": "Проклятый топор в тёмном лесу"
+        },
+        {
+          "time": 240.5,
+          "src": "media/slides/ch04_033.webp",
+          "title": "Добрый кузнец выковал железное тело, но не сердце"
+        },
+        {
+          "time": 250.04,
+          "src": "media/slides/ch04_034.webp",
+          "title": "Тихий шаг Дровосека по лесной дороге"
+        },
+        {
+          "time": 257.42,
+          "src": "media/slides/ch04_035.webp",
+          "title": "Дровосек возвращает невесте её слово"
+        },
+        {
+          "time": 269.62,
+          "src": "media/slides/ch04_036.webp",
+          "title": "Верная невеста обещает ждать"
+        },
+        {
+          "time": 276.82,
+          "src": "media/slides/ch04_037.webp",
+          "title": "Страшила вытирает слёзы Дровосека платочком"
+        },
+        {
+          "time": 285.4,
+          "src": "media/slides/ch04_038.webp",
+          "title": "«Счастье — лучшее, что есть на земле»"
+        },
+        {
+          "time": 296.46,
+          "src": "media/slides/ch04_039.webp",
+          "title": "Спор о разуме и сердце на дороге"
+        },
+        {
+          "time": 307.26,
+          "src": "media/slides/ch04_040.webp",
+          "title": "Слеза на железной щеке"
+        },
+        {
+          "time": 322.4,
+          "src": "media/slides/ch04_041.webp",
+          "title": "Элли между разумом и сердцем на пути в лес"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c08_s04_0",
+          "shortsCode": "Круг 8",
+          "time": 132.0,
+          "question": "Почему именно Тотошка ничего не просит у Гудвина и первым срывает с него ширму?",
+          "anchor": "Запомните эти слова. Все в этой компании идут к Гудвину",
+          "shortSrc": "media/shorts/circle_08.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c09_s04_1",
+          "shortsCode": "Круг 9",
+          "time": 163.74,
+          "question": "Является ли дружба в пути сделкой — и когда другой перестаёт быть средством?",
+          "anchor": "Мелочь, но не пропустите её. Элли буквально ведёт счёт чужим",
+          "shortSrc": "media/shorts/circle_09.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c06_s04_2",
+          "shortsCode": "Круг 6",
+          "time": 305.8,
+          "question": "Почему Страшила, Дровосек и Лев — это один человек, разобранный на три части?",
+          "anchor": "Остановимся на секунду. Дровосек уверяет, что без сердца не может",
+          "shortSrc": "media/shorts/circle_06.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c07_s04_3",
+          "shortsCode": "Круг 7",
+          "time": 305.81,
+          "question": "Почему спутники верят, что у них нет того, чем они пользуются с первой минуты?",
+          "anchor": "Остановимся на секунду. Дровосек уверяет, что без сердца не может",
+          "shortSrc": "media/shorts/circle_07.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch05",
+      "number": 5,
+      "title": "Раздел 5. В плену у Людоеда",
+      "shortTitle": "В плену у Людоеда",
+      "duration": 338.67,
+      "audio": "media/chapters/ch05.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch05_001.webp",
+          "title": "Путники углубляются в тёмный глухой лес"
+        },
+        {
+          "time": 3.2,
+          "src": "media/slides/ch05_002.webp",
+          "title": "Дровосек несёт Элли, Страшила тащит топор"
+        },
+        {
+          "time": 11.56,
+          "src": "media/slides/ch05_003.webp",
+          "title": "Ночной шалаш и тихая беседа друзей на страже"
+        },
+        {
+          "time": 20.6,
+          "src": "media/slides/ch05_004.webp",
+          "title": "Страшила внимательно учится новым словам"
+        },
+        {
+          "time": 26.48,
+          "src": "media/slides/ch05_005.webp",
+          "title": "Чистая, убранная дорога из жёлтого кирпича утром"
+        },
+        {
+          "time": 34.9,
+          "src": "media/slides/ch05_006.webp",
+          "title": "Столб с заманчивой доской у поворота дороги"
+        },
+        {
+          "time": 46.0,
+          "src": "media/slides/ch05_007.webp",
+          "title": "Приманка у поворота в тёмную чащу"
+        },
+        {
+          "time": 59.02,
+          "src": "media/slides/ch05_008.webp",
+          "title": "Элли опрометью бежит за поворот дороги"
+        },
+        {
+          "time": 67.64,
+          "src": "media/slides/ch05_009.webp",
+          "title": "Тотошка с весёлым лаем мчится следом"
+        },
+        {
+          "time": 70.52,
+          "src": "media/slides/ch05_010.webp",
+          "title": "Дровосек и Страшила увлечённо спорят позади"
+        },
+        {
+          "time": 79.6,
+          "src": "media/slides/ch05_011.webp",
+          "title": "Внезапный крик Элли и яростный лай Тотошки"
+        },
+        {
+          "time": 84.86,
+          "src": "media/slides/ch05_012.webp",
+          "title": "Огромная лохматая тень мелькает в чаще"
+        },
+        {
+          "time": 91.22,
+          "src": "media/slides/ch05_013.webp",
+          "title": "Бесчувственный Тотошка под деревом"
+        },
+        {
+          "time": 96.48,
+          "src": "media/slides/ch05_014.webp",
+          "title": "Белка с ветки стыдит Дровосека и Страшилу"
+        },
+        {
+          "time": 105.86,
+          "src": "media/slides/ch05_015.webp",
+          "title": "Отважный Тотошка бросается на Людоеда"
+        },
+        {
+          "time": 115.44,
+          "src": "media/slides/ch05_016.webp",
+          "title": "Дровосек бережно укладывает Тотошку на мягкий мох"
+        },
+        {
+          "time": 125.92,
+          "src": "media/slides/ch05_017.webp",
+          "title": "Мрачный замок Людоеда за серой стеной и рвом"
+        },
+        {
+          "time": 131.7,
+          "src": "media/slides/ch05_018.webp",
+          "title": "Опустевший, заброшенный двор замка Людоеда"
+        },
+        {
+          "time": 144.74,
+          "src": "media/slides/ch05_019.webp",
+          "title": "Связанная Элли на столе, Людоед точит огромный нож"
+        },
+        {
+          "time": 152.56,
+          "src": "media/slides/ch05_020.webp",
+          "title": "Людоед злорадно хвалится своей хитрой приманкой"
+        },
+        {
+          "time": 159.98,
+          "src": "media/slides/ch05_021.webp",
+          "title": "Людоед зевает и уходит вздремнуть в спальню"
+        },
+        {
+          "time": 165.62,
+          "src": "media/slides/ch05_022.webp",
+          "title": "Настоящая опасность в сказке Волкова"
+        },
+        {
+          "time": 182.76,
+          "src": "media/slides/ch05_023.webp",
+          "title": "Друзья в раздумье перед глубоким рвом"
+        },
+        {
+          "time": 191.52,
+          "src": "media/slides/ch05_024.webp",
+          "title": "Дровосек рубит дерево, и оно ложится мостом на стену"
+        },
+        {
+          "time": 198.48,
+          "src": "media/slides/ch05_025.webp",
+          "title": "Белка заглядывает в окно кухни и видит плачущую Элли"
+        },
+        {
+          "time": 206.0,
+          "src": "media/slides/ch05_026.webp",
+          "title": "Страшила храбро перебирается по стволу и падает во двор"
+        },
+        {
+          "time": 214.1,
+          "src": "media/slides/ch05_027.webp",
+          "title": "Белка перегрызает верёвки Элли"
+        },
+        {
+          "time": 218.06,
+          "src": "media/slides/ch05_028.webp",
+          "title": "Страшила отпирает ворота и опускает подъёмный мост"
+        },
+        {
+          "time": 223.08,
+          "src": "media/slides/ch05_029.webp",
+          "title": "Дровосек вышибает дверь, и друзья бегут в лес (1/4)"
+        },
+        {
+          "time": 230.82,
+          "src": "media/slides/ch05_030.webp",
+          "title": "Людоед в шлеме из кастрюли гонится за беглецами (2/4)"
+        },
+        {
+          "time": 244.18,
+          "src": "media/slides/ch05_031.webp",
+          "title": "Дровосек укрывает Элли у дерева и готовится к бою (3/4)"
+        },
+        {
+          "time": 247.76,
+          "src": "media/slides/ch05_032.webp",
+          "title": "Страшила бросается под ноги бегущему Людоеду (4/4)"
+        },
+        {
+          "time": 253.38,
+          "src": "media/slides/ch05_033.webp",
+          "title": "Людоед летит кувырком, Дровосек наносит решающий удар"
+        },
+        {
+          "time": 263.48,
+          "src": "media/slides/ch05_034.webp",
+          "title": "Дровосек хвалит Страшилу после боя"
+        },
+        {
+          "time": 276.12,
+          "src": "media/slides/ch05_035.webp",
+          "title": "Элли благодарит друзей, Страшила восхищается новым словом"
+        },
+        {
+          "time": 291.12,
+          "src": "media/slides/ch05_036.webp",
+          "title": "Страшила огорчается, что у него «только самоотверженность»"
+        },
+        {
+          "time": 301.44,
+          "src": "media/slides/ch05_037.webp",
+          "title": "Элли зашивает кафтан Страшилы и слышит слабый визг"
+        },
+        {
+          "time": 307.46,
+          "src": "media/slides/ch05_038.webp",
+          "title": "Дровосек выносит на руках верного Тотошку"
+        },
+        {
+          "time": 317.08,
+          "src": "media/slides/ch05_039.webp",
+          "title": "Воссоединённые друзья в лучах лесного солнца"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c03_s05_0",
+          "shortsCode": "Круг 3",
+          "time": 165.23,
+          "question": "Почему «безопасная сказка для детей» оказалась жёсткой притчей о страхе и власти?",
+          "anchor": "Вот здесь стоит вспомнить предисловие Баума о «сказке без кошмаров»",
+          "shortSrc": "media/shorts/circle_03.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c07_s05_1",
+          "shortsCode": "Круг 7",
+          "time": 316.73,
+          "question": "Почему спутники верят, что у них нет того, чем они пользуются с первой минуты?",
+          "anchor": "Остановимся на секунду. Страшила только что перехитрил свирепого Людоеда, но",
+          "shortSrc": "media/shorts/circle_07.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "title": "Раздел 6. Трусливый Лев и саблезубые тигры",
+      "shortTitle": "Трусливый Лев и саблезубые тигры",
+      "duration": 327.01,
+      "audio": "media/chapters/ch06.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch06_001.webp",
+          "title": "Тревожный сон Элли в лесном дупле"
+        },
+        {
+          "time": 8.08,
+          "src": "media/slides/ch06_002.webp",
+          "title": "Утром путники снова идут по мрачному лесу"
+        },
+        {
+          "time": 11.68,
+          "src": "media/slides/ch06_003.webp",
+          "title": "Дровосек снова хвалит находчивость Страшилы"
+        },
+        {
+          "time": 19.5,
+          "src": "media/slides/ch06_004.webp",
+          "title": "Страшила ощупывает голову: «Нет, солома»"
+        },
+        {
+          "time": 24.28,
+          "src": "media/slides/ch06_005.webp",
+          "title": "На дорогу с громовым рычанием выскакивает Лев"
+        },
+        {
+          "time": 29.16,
+          "src": "media/slides/ch06_006.webp",
+          "title": "Лев подбрасывает Страшилу и сбивает воронку Дровосека"
+        },
+        {
+          "time": 37.7,
+          "src": "media/slides/ch06_007.webp",
+          "title": "Крохотный Тотошка смело бросается на Льва"
+        },
+        {
+          "time": 41.08,
+          "src": "media/slides/ch06_008.webp",
+          "title": "Элли выбегает вперёд и заслоняет Тотошку"
+        },
+        {
+          "time": 47.42,
+          "src": "media/slides/ch06_009.webp",
+          "title": "Элли бесстрашно отчитывает Льва: «Ты просто трус!»"
+        },
+        {
+          "time": 53.06,
+          "src": "media/slides/ch06_010.webp",
+          "title": "Лев замирает в полном изумлении"
+        },
+        {
+          "time": 59.66,
+          "src": "media/slides/ch06_011.webp",
+          "title": "Трусливый Лев утирает слёзы кисточкой хвоста"
+        },
+        {
+          "time": 69.06,
+          "src": "media/slides/ch06_012.webp",
+          "title": "Лев стыдится своей трусости перед всем лесом"
+        },
+        {
+          "time": 80.14,
+          "src": "media/slides/ch06_013.webp",
+          "title": "Дровосек спрашивает Льва о сердце"
+        },
+        {
+          "time": 91.26,
+          "src": "media/slides/ch06_014.webp",
+          "title": "Задумчивый Лев рассуждает о сердце и трусости"
+        },
+        {
+          "time": 96.68,
+          "src": "media/slides/ch06_015.webp",
+          "title": "Лев просит принять его в компанию на пути к Гудвину"
+        },
+        {
+          "time": 109.32,
+          "src": "media/slides/ch06_016.webp",
+          "title": "Элли с радостью принимает Льва в друзья"
+        },
+        {
+          "time": 117.3,
+          "src": "media/slides/ch06_017.webp",
+          "title": "Вся пятёрка в сборе на дороге из жёлтого кирпича"
+        },
+        {
+          "time": 134.52,
+          "src": "media/slides/ch06_018.webp",
+          "title": "Вечерний костёр в лесу"
+        },
+        {
+          "time": 141.28,
+          "src": "media/slides/ch06_019.webp",
+          "title": "Последний кусок хлеба и предложение Льва"
+        },
+        {
+          "time": 148.6,
+          "src": "media/slides/ch06_020.webp",
+          "title": "Дровосек умоляет никого не убивать"
+        },
+        {
+          "time": 157.3,
+          "src": "media/slides/ch06_021.webp",
+          "title": "Лев молча уходит один в ночную чащу"
+        },
+        {
+          "time": 160.16,
+          "src": "media/slides/ch06_022.webp",
+          "title": "Страшила собирает в темноте полную корзину орехов"
+        },
+        {
+          "time": 164.48,
+          "src": "media/slides/ch06_023.webp",
+          "title": "Путь преграждает глубокий овраг с острыми камнями"
+        },
+        {
+          "time": 169.56,
+          "src": "media/slides/ch06_024.webp",
+          "title": "Лев вызывается перепрыгнуть овраг с друзьями на спине"
+        },
+        {
+          "time": 173.28,
+          "src": "media/slides/ch06_025.webp",
+          "title": "Страшила первым садится на спину Льва"
+        },
+        {
+          "time": 180.34,
+          "src": "media/slides/ch06_026.webp",
+          "title": "Могучий прыжок Льва через глубокий овраг"
+        },
+        {
+          "time": 183.72,
+          "src": "media/slides/ch06_027.webp",
+          "title": "Угрюмый лес саблезубых тигров"
+        },
+        {
+          "time": 192.64,
+          "src": "media/slides/ch06_028.webp",
+          "title": "Лев шёпотом рассказывает о саблезубых тиграх"
+        },
+        {
+          "time": 198.42,
+          "src": "media/slides/ch06_029.webp",
+          "title": "Второй овраг, слишком широкий даже для Льва"
+        },
+        {
+          "time": 205.9,
+          "src": "media/slides/ch06_030.webp",
+          "title": "Дровосек рубит высокое дерево мостом через пропасть"
+        },
+        {
+          "time": 213.64,
+          "src": "media/slides/ch06_031.webp",
+          "title": "Из чащи выскакивают два саблезубых тигра (1/4)"
+        },
+        {
+          "time": 219.66,
+          "src": "media/slides/ch06_032.webp",
+          "title": "Страшный рёв Льва на миг останавливает тигров (2/4)"
+        },
+        {
+          "time": 226.94,
+          "src": "media/slides/ch06_033.webp",
+          "title": "Друзья перебегают на берег, тигры идут по бревну (3/4)"
+        },
+        {
+          "time": 233.46,
+          "src": "media/slides/ch06_034.webp",
+          "title": "Трусливый Лев готов драться насмерть за друзей (4/4)"
+        },
+        {
+          "time": 250.74,
+          "src": "media/slides/ch06_035.webp",
+          "title": "Дровосек перерубает ствол, и тигры падают в пропасть"
+        },
+        {
+          "time": 262.4,
+          "src": "media/slides/ch06_036.webp",
+          "title": "Бьющееся сердце Льва и печальный вздох Дровосека"
+        },
+        {
+          "time": 272.66,
+          "src": "media/slides/ch06_037.webp",
+          "title": "Широкая быстрая река и мудрый совет Страшилы"
+        },
+        {
+          "time": 287.96,
+          "src": "media/slides/ch06_038.webp",
+          "title": "Страшила скромно уверяет, что он «ещё не умный»"
+        },
+        {
+          "time": 300.86,
+          "src": "media/slides/ch06_039.webp",
+          "title": "Настоящая дружба, рождённая в общей опасности"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c06_s06_0",
+          "shortsCode": "Круг 6",
+          "time": 115.98,
+          "question": "Почему Страшила, Дровосек и Лев — это один человек, разобранный на три части?",
+          "anchor": "Остановимся на секунду. Теперь рядом с Элли собрались все трое:",
+          "shortSrc": "media/shorts/circle_06.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c07_s06_1",
+          "shortsCode": "Круг 7",
+          "time": 299.32,
+          "question": "Почему спутники верят, что у них нет того, чем они пользуются с первой минуты?",
+          "anchor": "Подумайте вот над чем. Трус Лев готов умереть за друзей",
+          "shortSrc": "media/shorts/circle_07.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c09_s06_2",
+          "shortsCode": "Круг 9",
+          "time": 299.33,
+          "question": "Является ли дружба в пути сделкой — и когда другой перестаёт быть средством?",
+          "anchor": "Подумайте вот над чем. Трус Лев готов умереть за друзей",
+          "shortSrc": "media/shorts/circle_09.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch07",
+      "number": 7,
+      "title": "Раздел 7. Переправа через реку и маковое поле",
+      "shortTitle": "Переправа через реку и маковое поле",
+      "duration": 304.31,
+      "audio": "media/chapters/ch07.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch07_001.webp",
+          "title": "Дровосек заканчивает плот и вырубает два шеста"
+        },
+        {
+          "time": 5.57,
+          "src": "media/slides/ch07_002.webp",
+          "title": "Путники плывут на плоту через быструю реку"
+        },
+        {
+          "time": 10.85,
+          "src": "media/slides/ch07_003.webp",
+          "title": "Сильное течение подхватывает плот на середине реки"
+        },
+        {
+          "time": 19.43,
+          "src": "media/slides/ch07_004.webp",
+          "title": "Плот уносит течением, а Страшила остаётся висеть на шесте"
+        },
+        {
+          "time": 31.53,
+          "src": "media/slides/ch07_005.webp",
+          "title": "Одинокий Страшила на шесте посреди широкой реки"
+        },
+        {
+          "time": 39.0,
+          "src": "media/slides/ch07_006.webp",
+          "title": "Лев пересиливает страх воды и тянет плот к берегу"
+        },
+        {
+          "time": 50.5,
+          "src": "media/slides/ch07_007.webp",
+          "title": "Измученные путники на берегу, Лев греется на солнце"
+        },
+        {
+          "time": 59.35,
+          "src": "media/slides/ch07_008.webp",
+          "title": "Элли твёрдо решает вернуться за Страшилой"
+        },
+        {
+          "time": 66.91,
+          "src": "media/slides/ch07_009.webp",
+          "title": "Все поворачивают назад, против течения, ради друга"
+        },
+        {
+          "time": 79.39,
+          "src": "media/slides/ch07_010.webp",
+          "title": "Вдали показывается одинокая фигурка на шесте"
+        },
+        {
+          "time": 85.25,
+          "src": "media/slides/ch07_011.webp",
+          "title": "Дровосек кричит через медную воронку, как в рупор"
+        },
+        {
+          "time": 96.07,
+          "src": "media/slides/ch07_012.webp",
+          "title": "Страшила радостно машет с шеста в ответ"
+        },
+        {
+          "time": 100.0,
+          "src": "media/slides/ch07_013.webp",
+          "title": "Важный длинноногий Аист засыпает на одной ноге"
+        },
+        {
+          "time": 108.23,
+          "src": "media/slides/ch07_014.webp",
+          "title": "Аист переносит лёгкого Страшилу с шеста на берег"
+        },
+        {
+          "time": 115.59,
+          "src": "media/slides/ch07_015.webp",
+          "title": "Радостный Страшила приплясывает на берегу"
+        },
+        {
+          "time": 122.91,
+          "src": "media/slides/ch07_016.webp",
+          "title": "Широкий луг, усеянный огромными алыми маками"
+        },
+        {
+          "time": 129.19,
+          "src": "media/slides/ch07_017.webp",
+          "title": "Коварный усыпляющий аромат алых маков"
+        },
+        {
+          "time": 135.31,
+          "src": "media/slides/ch07_018.webp",
+          "title": "Элли и Тотошка засыпают среди алых маков"
+        },
+        {
+          "time": 142.67,
+          "src": "media/slides/ch07_019.webp",
+          "title": "На Страшилу и Дровосека запах маков не действует"
+        },
+        {
+          "time": 146.19,
+          "src": "media/slides/ch07_020.webp",
+          "title": "Страшила велит Льву бежать к краю макового поля"
+        },
+        {
+          "time": 151.19,
+          "src": "media/slides/ch07_021.webp",
+          "title": "Страшила и Дровосек выносят спящую Элли на скрещённых руках"
+        },
+        {
+          "time": 157.21,
+          "src": "media/slides/ch07_022.webp",
+          "title": "Могучий Лев засыпает в нескольких шагах от края поля"
+        },
+        {
+          "time": 166.65,
+          "src": "media/slides/ch07_023.webp",
+          "title": "Друзья с горечью ждут на свежей лужайке у реки"
+        },
+        {
+          "time": 175.17,
+          "src": "media/slides/ch07_024.webp",
+          "title": "Железный Дровосек замечает движение в траве"
+        },
+        {
+          "time": 182.51,
+          "src": "media/slides/ch07_025.webp",
+          "title": "Свирепый жёлтый дикий кот гонится за серой мышкой"
+        },
+        {
+          "time": 188.39,
+          "src": "media/slides/ch07_026.webp",
+          "title": "Дровосек спасает беззащитную мышку от дикого кота"
+        },
+        {
+          "time": 196.03,
+          "src": "media/slides/ch07_027.webp",
+          "title": "Мышка благодарит смущённого Дровосека"
+        },
+        {
+          "time": 201.81,
+          "src": "media/slides/ch07_028.webp",
+          "title": "«У меня нет сердца, но я всегда помогаю слабому»"
+        },
+        {
+          "time": 208.61,
+          "src": "media/slides/ch07_029.webp",
+          "title": "Королева полевых мышей Рамина и её подданные"
+        },
+        {
+          "time": 218.77,
+          "src": "media/slides/ch07_030.webp",
+          "title": "Находчивый план Страшилы и тележка Дровосека"
+        },
+        {
+          "time": 232.69,
+          "src": "media/slides/ch07_031.webp",
+          "title": "Тысячи мышей вывозят спящего Льва из макового поля"
+        },
+        {
+          "time": 241.29,
+          "src": "media/slides/ch07_032.webp",
+          "title": "Королева Рамина дарит Элли серебряный свисточек"
+        },
+        {
+          "time": 248.15,
+          "src": "media/slides/ch07_033.webp",
+          "title": "Проснувшийся Лев удивляется своему спасению"
+        },
+        {
+          "time": 258.89,
+          "src": "media/slides/ch07_034.webp",
+          "title": "Лев смотрит на коварное маковое поле"
+        },
+        {
+          "time": 264.31,
+          "src": "media/slides/ch07_035.webp",
+          "title": "Сила дружного единства маленьких мышей"
+        },
+        {
+          "time": 279.29,
+          "src": "media/slides/ch07_036.webp",
+          "title": "Живое сердце Дровосека и смекалка Страшилы"
+        },
+        {
+          "time": 289.05,
+          "src": "media/slides/ch07_037.webp",
+          "title": "Неразлучные друзья возвращаются на дорогу к Изумрудному городу"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c07_s07_0",
+          "shortsCode": "Круг 7",
+          "time": 279.41,
+          "question": "Почему спутники верят, что у них нет того, чем они пользуются с первой минуты?",
+          "anchor": "Остановимся на секунду. Дровосек «без сердца» спасает крошечную мышь, Страшила",
+          "shortSrc": "media/shorts/circle_07.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c09_s07_1",
+          "shortsCode": "Круг 9",
+          "time": 279.42,
+          "question": "Является ли дружба в пути сделкой — и когда другой перестаёт быть средством?",
+          "anchor": "Остановимся на секунду. Дровосек «без сердца» спасает крошечную мышь, Страшила",
+          "shortSrc": "media/shorts/circle_09.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch08",
+      "number": 8,
+      "title": "Раздел 8. Ворота Изумрудного города",
+      "shortTitle": "Ворота Изумрудного города",
+      "duration": 289.86,
+      "audio": "media/chapters/ch08.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch08_001.webp",
+          "title": "Друзья снова выходят на дорогу из жёлтого кирпича"
+        },
+        {
+          "time": 5.4,
+          "src": "media/slides/ch08_002.webp",
+          "title": "Ярко-зелёные изгороди и домики Изумрудной страны"
+        },
+        {
+          "time": 14.92,
+          "src": "media/slides/ch08_003.webp",
+          "title": "Жители Изумрудной страны в остроконечных зелёных шляпах"
+        },
+        {
+          "time": 19.98,
+          "src": "media/slides/ch08_004.webp",
+          "title": "Жители сторонятся большого Льва и Тотошки"
+        },
+        {
+          "time": 24.4,
+          "src": "media/slides/ch08_005.webp",
+          "title": "Элли просится на ночлег в зелёный домик"
+        },
+        {
+          "time": 31.04,
+          "src": "media/slides/ch08_006.webp",
+          "title": "Хозяйка впускает путников, узнав, что Лев ручной"
+        },
+        {
+          "time": 35.74,
+          "src": "media/slides/ch08_007.webp",
+          "title": "Ужин в домике и удивление хозяина при имени Гудвина"
+        },
+        {
+          "time": 43.78,
+          "src": "media/slides/ch08_008.webp",
+          "title": "Народные слухи о Великом Гудвине за ужином"
+        },
+        {
+          "time": 54.04,
+          "src": "media/slides/ch08_009.webp",
+          "title": "Невидимый правитель за закрытыми дверями дворца"
+        },
+        {
+          "time": 65.18,
+          "src": "media/slides/ch08_010.webp",
+          "title": "Слухи о чудесных превращениях Гудвина"
+        },
+        {
+          "time": 72.3,
+          "src": "media/slides/ch08_011.webp",
+          "title": "Кульки с мозгами, сушащиеся сердца и горшок смелости"
+        },
+        {
+          "time": 86.12,
+          "src": "media/slides/ch08_012.webp",
+          "title": "Хозяин боязливо оглядывается на кровать"
+        },
+        {
+          "time": 92.04,
+          "src": "media/slides/ch08_013.webp",
+          "title": "Слабое зелёное сияние на утреннем горизонте"
+        },
+        {
+          "time": 96.96,
+          "src": "media/slides/ch08_014.webp",
+          "title": "Высокая стена и огромные ворота, сверкающие изумрудами"
+        },
+        {
+          "time": 105.56,
+          "src": "media/slides/ch08_015.webp",
+          "title": "Элли звонит в большой колокол у ворот"
+        },
+        {
+          "time": 108.42,
+          "src": "media/slides/ch08_016.webp",
+          "title": "Страж Ворот Фарамант встречает путников"
+        },
+        {
+          "time": 115.96,
+          "src": "media/slides/ch08_017.webp",
+          "title": "Фарамант предупреждает о грозном гневе Гудвина"
+        },
+        {
+          "time": 127.06,
+          "src": "media/slides/ch08_018.webp",
+          "title": "Фарамант соглашается пропустить гостей при одном условии"
+        },
+        {
+          "time": 132.86,
+          "src": "media/slides/ch08_019.webp",
+          "title": "Зелёная сумка Фараманта с очками"
+        },
+        {
+          "time": 139.14,
+          "src": "media/slides/ch08_020.webp",
+          "title": "Фарамант протягивает Элли зелёные очки"
+        },
+        {
+          "time": 143.96,
+          "src": "media/slides/ch08_021.webp",
+          "title": "Удивлённая Элли смотрит на зелёные очки"
+        },
+        {
+          "time": 146.26,
+          "src": "media/slides/ch08_022.webp",
+          "title": "Фарамант объясняет приказ Мудрого Гудвина"
+        },
+        {
+          "time": 153.2,
+          "src": "media/slides/ch08_023.webp",
+          "title": "Крошечный золотой замочек на зелёных очках"
+        },
+        {
+          "time": 159.2,
+          "src": "media/slides/ch08_024.webp",
+          "title": "Фарамант запирает зелёные очки на всех пятерых"
+        },
+        {
+          "time": 167.58,
+          "src": "media/slides/ch08_025.webp",
+          "title": "Зачем запирать зелёные очки на замочек?"
+        },
+        {
+          "time": 180.88,
+          "src": "media/slides/ch08_026.webp",
+          "title": "Мир сквозь зелёные стёкла очков"
+        },
+        {
+          "time": 191.28,
+          "src": "media/slides/ch08_027.webp",
+          "title": "Внутренняя дверь распахивается, и путники ахают"
+        },
+        {
+          "time": 195.84,
+          "src": "media/slides/ch08_028.webp",
+          "title": "Сияющие дома и мостовые Изумрудного города"
+        },
+        {
+          "time": 201.22,
+          "src": "media/slides/ch08_029.webp",
+          "title": "Улицы города и солнце с зелёными лучами"
+        },
+        {
+          "time": 207.64,
+          "src": "media/slides/ch08_030.webp",
+          "title": "Дворец Гудвина за высокой стеной и поднятым мостом"
+        },
+        {
+          "time": 215.68,
+          "src": "media/slides/ch08_031.webp",
+          "title": "Солдат Дин Гиор с великолепной зелёной бородой"
+        },
+        {
+          "time": 226.7,
+          "src": "media/slides/ch08_032.webp",
+          "title": "Дин Гиор увлечённо расчёсывает бороду и никого не слышит"
+        },
+        {
+          "time": 237.8,
+          "src": "media/slides/ch08_033.webp",
+          "title": "Громовой рык Льва наконец долетает до Дин Гиора"
+        },
+        {
+          "time": 243.4,
+          "src": "media/slides/ch08_034.webp",
+          "title": "Дин Гиор опускает мост и ведёт гостей в приёмную"
+        },
+        {
+          "time": 248.34,
+          "src": "media/slides/ch08_035.webp",
+          "title": "Дин Гиор докладывает Гудвину через закрытую дверь"
+        },
+        {
+          "time": 253.32,
+          "src": "media/slides/ch08_036.webp",
+          "title": "Гудвин соглашается принять путников строго по одному в день"
+        },
+        {
+          "time": 261.38,
+          "src": "media/slides/ch08_037.webp",
+          "title": "Флита провожает Элли в роскошную зелёную комнату"
+        },
+        {
+          "time": 272.12,
+          "src": "media/slides/ch08_038.webp",
+          "title": "Загадка закрытой двери и механики власти Гудвина"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c01_s08_0",
+          "shortsCode": "Круг 1",
+          "time": 165.94,
+          "question": "Почему оба слова в названии книги оказываются обманом?",
+          "anchor": "Остановимся на минуту прямо у ворот. Если город и без",
+          "shortSrc": "media/shorts/circle_01.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c10_s08_1",
+          "shortsCode": "Круг 10",
+          "time": 165.95,
+          "question": "Зачем Изумрудному городу зелёные очки на замочке — и почему путники их надевают?",
+          "anchor": "Остановимся на минуту прямо у ворот. Если город и без",
+          "shortSrc": "media/shorts/circle_10.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c11_s08_2",
+          "shortsCode": "Круг 11",
+          "time": 270.52,
+          "question": "Почему Гудвин меняет маски и говорит, что его главное оружие — страх?",
+          "anchor": "Вот здесь стоит задуматься. Почему привратник запирает очки на замок,",
+          "shortSrc": "media/shorts/circle_11.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch09",
+      "number": 9,
+      "title": "Раздел 9. Четыре обличья Гудвина",
+      "shortTitle": "Четыре обличья Гудвина",
+      "duration": 335.35,
+      "audio": "media/chapters/ch09.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch09_001.webp",
+          "title": "Флита ведёт Элли в тронный зал"
+        },
+        {
+          "time": 4.92,
+          "src": "media/slides/ch09_002.webp",
+          "title": "Толпа нарядных придворных в соседнем зале"
+        },
+        {
+          "time": 8.78,
+          "src": "media/slides/ch09_003.webp",
+          "title": "Придворные сплетничают и гордятся службой у закрытых дверей"
+        },
+        {
+          "time": 22.62,
+          "src": "media/slides/ch09_004.webp",
+          "title": "Придворные видят серебряные башмачки и кланяются до земли"
+        },
+        {
+          "time": 31.0,
+          "src": "media/slides/ch09_005.webp",
+          "title": "Служба перед вечно закрытой дверью"
+        },
+        {
+          "time": 40.5,
+          "src": "media/slides/ch09_006.webp",
+          "title": "Дин Гиор открывает дверь, Элли входит в тронный зал"
+        },
+        {
+          "time": 50.26,
+          "src": "media/slides/ch09_007.webp",
+          "title": "Огромная Живая Голова на троне из зелёного мрамора"
+        },
+        {
+          "time": 56.0,
+          "src": "media/slides/ch09_008.webp",
+          "title": "Гладкое лицо и блестящий голый череп Головы"
+        },
+        {
+          "time": 64.56,
+          "src": "media/slides/ch09_009.webp",
+          "title": "Элли внимательно вглядывается в Живую Голову"
+        },
+        {
+          "time": 72.4,
+          "src": "media/slides/ch09_010.webp",
+          "title": "Глаза Головы со скрипом поворачиваются к потолку"
+        },
+        {
+          "time": 79.34,
+          "src": "media/slides/ch09_011.webp",
+          "title": "«Я — Гудвин, Великий и Ужасный!»"
+        },
+        {
+          "time": 87.5,
+          "src": "media/slides/ch09_012.webp",
+          "title": "Рот Головы неподвижен, а голос звучит со стороны"
+        },
+        {
+          "time": 96.42,
+          "src": "media/slides/ch09_013.webp",
+          "title": "Глаза Головы живут собственной жизнью"
+        },
+        {
+          "time": 101.74,
+          "src": "media/slides/ch09_014.webp",
+          "title": "Элли рассказывает о Гингеме, друзьях и книге Виллины"
+        },
+        {
+          "time": 107.04,
+          "src": "media/slides/ch09_015.webp",
+          "title": "При слове «Канзас» голос теплеет"
+        },
+        {
+          "time": 116.18,
+          "src": "media/slides/ch09_016.webp",
+          "title": "Голос обрывается, глаза Головы отворачиваются"
+        },
+        {
+          "time": 121.78,
+          "src": "media/slides/ch09_017.webp",
+          "title": "Элли просит исполнить желания друзей и вернуть её домой"
+        },
+        {
+          "time": 130.72,
+          "src": "media/slides/ch09_018.webp",
+          "title": "Условие Гудвина: освободить Фиолетовую страну от Бастинды"
+        },
+        {
+          "time": 142.06,
+          "src": "media/slides/ch09_019.webp",
+          "title": "Элли возражает, но слово Гудвина — закон"
+        },
+        {
+          "time": 152.44,
+          "src": "media/slides/ch09_020.webp",
+          "title": "Элли выходит из тронного зала в слезах"
+        },
+        {
+          "time": 154.88,
+          "src": "media/slides/ch09_021.webp",
+          "title": "Страшила видит на троне прекрасную Морскую Деву"
+        },
+        {
+          "time": 163.9,
+          "src": "media/slides/ch09_022.webp",
+          "title": "Лицо-маска и механические взмахи веера Морской Девы"
+        },
+        {
+          "time": 171.3,
+          "src": "media/slides/ch09_023.webp",
+          "title": "Голос со стороны требует лишить Бастинду силы ради мозгов"
+        },
+        {
+          "time": 180.12,
+          "src": "media/slides/ch09_024.webp",
+          "title": "На третий день входит Железный Дровосек с топором"
+        },
+        {
+          "time": 184.36,
+          "src": "media/slides/ch09_025.webp",
+          "title": "Двенадцатиногое чудовище на троне"
+        },
+        {
+          "time": 192.74,
+          "src": "media/slides/ch09_026.webp",
+          "title": "Бесстрашный Дровосек не пугается чудовища"
+        },
+        {
+          "time": 196.22,
+          "src": "media/slides/ch09_027.webp",
+          "title": "Рассерженный Дровосек шагает вперёд, снимая топор"
+        },
+        {
+          "time": 205.74,
+          "src": "media/slides/ch09_028.webp",
+          "title": "Чудовище испуганно визжит: «Ни с места!»"
+        },
+        {
+          "time": 214.24,
+          "src": "media/slides/ch09_029.webp",
+          "title": "Четвёртым в зал входит решительный Трусливый Лев"
+        },
+        {
+          "time": 221.72,
+          "src": "media/slides/ch09_030.webp",
+          "title": "Над троном пылает Огненный Шар"
+        },
+        {
+          "time": 226.04,
+          "src": "media/slides/ch09_031.webp",
+          "title": "Голос грозит Льву страхом перед мышами и лягушками"
+        },
+        {
+          "time": 233.34,
+          "src": "media/slides/ch09_032.webp",
+          "title": "Жар пламени обращает Льва в бегство"
+        },
+        {
+          "time": 241.54,
+          "src": "media/slides/ch09_033.webp",
+          "title": "Четыре обличья Гудвина над пустым троном"
+        },
+        {
+          "time": 249.82,
+          "src": "media/slides/ch09_034.webp",
+          "title": "Вера Элли в могущество Великого Волшебника"
+        },
+        {
+          "time": 263.74,
+          "src": "media/slides/ch09_035.webp",
+          "title": "Приунывшие друзья собираются вместе во дворце"
+        },
+        {
+          "time": 271.98,
+          "src": "media/slides/ch09_036.webp",
+          "title": "Элли вытирает слёзы и решается попробовать"
+        },
+        {
+          "time": 280.82,
+          "src": "media/slides/ch09_037.webp",
+          "title": "Лев и Страшила решают идти вместе с Элли"
+        },
+        {
+          "time": 293.1,
+          "src": "media/slides/ch09_038.webp",
+          "title": "Железный Дровосек не оставит друзей"
+        },
+        {
+          "time": 302.64,
+          "src": "media/slides/ch09_039.webp",
+          "title": "Тотошка важно обещает не бросить товарищей"
+        },
+        {
+          "time": 308.04,
+          "src": "media/slides/ch09_040.webp",
+          "title": "Сделка превращается в настоящую дружбу"
+        },
+        {
+          "time": 323.22,
+          "src": "media/slides/ch09_041.webp",
+          "title": "Сборы на рассвете: топор, свежая солома и краски"
+        },
+        {
+          "time": 331.0,
+          "src": "media/slides/ch09_042.webp",
+          "title": "Крик зелёного петуха и выход компании на восток"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c11_s09_0",
+          "shortsCode": "Круг 11",
+          "time": 241.53,
+          "question": "Почему Гудвин меняет маски и говорит, что его главное оружие — страх?",
+          "anchor": "Остановимся на минуту. Почему Гудвин принимает четверых друзей строго по",
+          "shortSrc": "media/shorts/circle_11.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c09_s09_1",
+          "shortsCode": "Круг 9",
+          "time": 307.93,
+          "question": "Является ли дружба в пути сделкой — и когда другой перестаёт быть средством?",
+          "anchor": "Вот здесь стоит прислушаться. Никто из друзей не обязан идти",
+          "shortSrc": "media/shorts/circle_09.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "title": "Раздел 10. В стране злой Бастинды",
+      "shortTitle": "В стране злой Бастинды",
+      "duration": 318.88,
+      "audio": "media/chapters/ch10.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch10_001.webp",
+          "title": "Дин Гиор провожает путников к городским воротам"
+        },
+        {
+          "time": 3.24,
+          "src": "media/slides/ch10_002.webp",
+          "title": "Фарамант снимает зелёные очки и прячет их в сумку"
+        },
+        {
+          "time": 9.24,
+          "src": "media/slides/ch10_003.webp",
+          "title": "Фарамант предупреждает: в Фиолетовую страну дороги нет"
+        },
+        {
+          "time": 14.24,
+          "src": "media/slides/ch10_004.webp",
+          "title": "Неудачный поход Гудвина против Бастинды"
+        },
+        {
+          "time": 19.5,
+          "src": "media/slides/ch10_005.webp",
+          "title": "«Идите туда, где всходит солнце»"
+        },
+        {
+          "time": 26.5,
+          "src": "media/slides/ch10_006.webp",
+          "title": "Путники идут на восток, Тотошка гоняется за бабочками"
+        },
+        {
+          "time": 34.06,
+          "src": "media/slides/ch10_007.webp",
+          "title": "Элли замечает нечто удивительное на Тотошке"
+        },
+        {
+          "time": 40.82,
+          "src": "media/slides/ch10_008.webp",
+          "title": "Ленточка на шее Тотошки стала белой"
+        },
+        {
+          "time": 47.26,
+          "src": "media/slides/ch10_009.webp",
+          "title": "Страшила глубокомысленно объявляет: «Колдовство!»"
+        },
+        {
+          "time": 57.72,
+          "src": "media/slides/ch10_010.webp",
+          "title": "Зелёные очки и белая ленточка"
+        },
+        {
+          "time": 66.18,
+          "src": "media/slides/ch10_011.webp",
+          "title": "Путники уходят от Изумрудного города, не разгадав тайну"
+        },
+        {
+          "time": 74.32,
+          "src": "media/slides/ch10_012.webp",
+          "title": "Путь по выжженному каменистому плоскогорью"
+        },
+        {
+          "time": 80.5,
+          "src": "media/slides/ch10_013.webp",
+          "title": "Ночлег на плоскогорье: Страшила и Дровосек на карауле"
+        },
+        {
+          "time": 88.02,
+          "src": "media/slides/ch10_014.webp",
+          "title": "Зоркий единственный глаз злой Бастинды"
+        },
+        {
+          "time": 98.34,
+          "src": "media/slides/ch10_015.webp",
+          "title": "Бастинда на крыльце замечает чужестранцев"
+        },
+        {
+          "time": 105.34,
+          "src": "media/slides/ch10_016.webp",
+          "title": "Свист Бастинды созывает стаю сорока волков"
+        },
+        {
+          "time": 113.34,
+          "src": "media/slides/ch10_017.webp",
+          "title": "Бастинда натравливает волков на путников"
+        },
+        {
+          "time": 118.84,
+          "src": "media/slides/ch10_018.webp",
+          "title": "Волки мчатся в темноту, Дровосек на страже"
+        },
+        {
+          "time": 124.2,
+          "src": "media/slides/ch10_019.webp",
+          "title": "Железный Дровосек выходит навстречу стае (1/3)"
+        },
+        {
+          "time": 131.12,
+          "src": "media/slides/ch10_020.webp",
+          "title": "Бой Железного Дровосека с сорока волками (2/3)"
+        },
+        {
+          "time": 137.54,
+          "src": "media/slides/ch10_021.webp",
+          "title": "Победа Дровосека над стаей волков (3/3)"
+        },
+        {
+          "time": 146.64,
+          "src": "media/slides/ch10_022.webp",
+          "title": "Утром Бастинда в бешенстве видит гибель волков"
+        },
+        {
+          "time": 151.44,
+          "src": "media/slides/ch10_023.webp",
+          "title": "Бастинда посылает стаю сорока хищных ворон"
+        },
+        {
+          "time": 157.82,
+          "src": "media/slides/ch10_024.webp",
+          "title": "Страшила выступает вперёд против ворон (1/3)"
+        },
+        {
+          "time": 164.22,
+          "src": "media/slides/ch10_025.webp",
+          "title": "Страшила нахлобучивает шляпу и расставляет руки (2/3)"
+        },
+        {
+          "time": 167.58,
+          "src": "media/slides/ch10_026.webp",
+          "title": "Схватка Страшилы с дерзким вожаком ворон (3/3)"
+        },
+        {
+          "time": 174.92,
+          "src": "media/slides/ch10_027.webp",
+          "title": "Храбрый Страшила побеждает всех сорок ворон"
+        },
+        {
+          "time": 179.22,
+          "src": "media/slides/ch10_028.webp",
+          "title": "Бастинда выпускает чёрную тучу диких пчёл"
+        },
+        {
+          "time": 189.32,
+          "src": "media/slides/ch10_029.webp",
+          "title": "Ум Страшилы и сердце Железного Дровосека в час опасности"
+        },
+        {
+          "time": 197.82,
+          "src": "media/slides/ch10_030.webp",
+          "title": "План Страшилы: укрыть друзей соломой (1/3)"
+        },
+        {
+          "time": 206.26,
+          "src": "media/slides/ch10_031.webp",
+          "title": "Дровосек укрывает друзей и встаёт в полный рост (2/3)"
+        },
+        {
+          "time": 212.26,
+          "src": "media/slides/ch10_032.webp",
+          "title": "Пчёлы ломают жала о твёрдое железо Дровосека (3/3)"
+        },
+        {
+          "time": 220.12,
+          "src": "media/slides/ch10_033.webp",
+          "title": "Друзья выбираются из-под соломы и снова набивают Страшилу"
+        },
+        {
+          "time": 225.12,
+          "src": "media/slides/ch10_034.webp",
+          "title": "Перепуганная Бастинда приказывает Мигунам вооружиться"
+        },
+        {
+          "time": 236.96,
+          "src": "media/slides/ch10_035.webp",
+          "title": "Робкая армия Мигунов с кастрюлями и горшками"
+        },
+        {
+          "time": 246.16,
+          "src": "media/slides/ch10_036.webp",
+          "title": "Рёв Льва обращает армию Мигунов в бегство"
+        },
+        {
+          "time": 254.16,
+          "src": "media/slides/ch10_037.webp",
+          "title": "Бастинда достаёт Золотую Шапку со дна сундука"
+        },
+        {
+          "time": 264.08,
+          "src": "media/slides/ch10_038.webp",
+          "title": "Два прежних вызова Летучих Обезьян"
+        },
+        {
+          "time": 279.72,
+          "src": "media/slides/ch10_039.webp",
+          "title": "Третье желание — последнее волшебство Бастинды"
+        },
+        {
+          "time": 287.72,
+          "src": "media/slides/ch10_040.webp",
+          "title": "Заклинание Бастинды в Золотой Шапке"
+        },
+        {
+          "time": 301.5,
+          "src": "media/slides/ch10_041.webp",
+          "title": "Прилёт Уорры и Летучих Обезьян: последний вызов"
+        },
+        {
+          "time": 309.14,
+          "src": "media/slides/ch10_042.webp",
+          "title": "Стая Летучих Обезьян с шумом ринулась на запад"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c02_s10_0",
+          "shortsCode": "Круг 2",
+          "time": 55.4,
+          "question": "Зачем сказка о волшебстве начинается с разговора о том, что волшебников нет?",
+          "anchor": "Остановимся на секунду. Почему ленточка на шее Тотошки вдруг стала",
+          "shortSrc": "media/shorts/circle_02.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c10_s10_1",
+          "shortsCode": "Круг 10",
+          "time": 55.41,
+          "question": "Зачем Изумрудному городу зелёные очки на замочке — и почему путники их надевают?",
+          "anchor": "Остановимся на секунду. Почему ленточка на шее Тотошки вдруг стала",
+          "shortSrc": "media/shorts/circle_10.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch11",
+      "number": 11,
+      "title": "Раздел 11. Плен, Фрегоза и гибель Бастинды",
+      "shortTitle": "Плен, Фрегоза и гибель Бастинды",
+      "duration": 312.12,
+      "audio": "media/chapters/ch11.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch11_001.webp",
+          "title": "Туча огромных Летучих Обезьян обрушивается на путников"
+        },
+        {
+          "time": 4.82,
+          "src": "media/slides/ch11_002.webp",
+          "title": "Летучие Обезьяны сбрасывают Железного Дровосека в ущелье"
+        },
+        {
+          "time": 13.74,
+          "src": "media/slides/ch11_003.webp",
+          "title": "Обезьяны потрошат Страшилу и забрасывают одежду на вершину горы"
+        },
+        {
+          "time": 21.34,
+          "src": "media/slides/ch11_004.webp",
+          "title": "Пленённого Льва уносят в железную клетку во дворце Бастинды"
+        },
+        {
+          "time": 28.24,
+          "src": "media/slides/ch11_005.webp",
+          "title": "Уорра протягивает когтистые лапы к перепуганной Элли"
+        },
+        {
+          "time": 35.12,
+          "src": "media/slides/ch11_006.webp",
+          "title": "Уорра в ужасе отступает, увидев серебряные башмачки"
+        },
+        {
+          "time": 44.38,
+          "src": "media/slides/ch11_007.webp",
+          "title": "Обезьяны бережно доставляют Элли к дворцу и улетают навсегда"
+        },
+        {
+          "time": 54.52,
+          "src": "media/slides/ch11_008.webp",
+          "title": "Бастинда дрожит от страха при виде серебряных башмачков"
+        },
+        {
+          "time": 64.0,
+          "src": "media/slides/ch11_009.webp",
+          "title": "Бастинда догадывается, что Элли не знает силы башмачков"
+        },
+        {
+          "time": 69.9,
+          "src": "media/slides/ch11_010.webp",
+          "title": "Бастинда приводит Элли на кухню к кухарке Фрегозе"
+        },
+        {
+          "time": 81.72,
+          "src": "media/slides/ch11_011.webp",
+          "title": "Лев перегрызает верёвки и с рёвом бросается на решётку"
+        },
+        {
+          "time": 91.22,
+          "src": "media/slides/ch11_012.webp",
+          "title": "Ночью Бастинда запирается на засовы в дальней спальне"
+        },
+        {
+          "time": 99.0,
+          "src": "media/slides/ch11_013.webp",
+          "title": "Ночью Элли приносит еду Льву и Тотошке в клетку"
+        },
+        {
+          "time": 107.8,
+          "src": "media/slides/ch11_014.webp",
+          "title": "Бастинда в ужасе убегает от разлитой на кухне воды"
+        },
+        {
+          "time": 117.48,
+          "src": "media/slides/ch11_015.webp",
+          "title": "Сцена, придуманная Александром Волковым"
+        },
+        {
+          "time": 128.0,
+          "src": "media/slides/ch11_016.webp",
+          "title": "Элли беседует с доброй кухаркой Фрегозой на кухне"
+        },
+        {
+          "time": 135.48,
+          "src": "media/slides/ch11_017.webp",
+          "title": "«Вас целые тысячи, а вы боитесь одной злой старухи»"
+        },
+        {
+          "time": 143.38,
+          "src": "media/slides/ch11_018.webp",
+          "title": "Фрегоза в ужасе отмахивается, боясь могущества Бастинды"
+        },
+        {
+          "time": 154.5,
+          "src": "media/slides/ch11_019.webp",
+          "title": "«Откуда вы это знаете?» — «Да нам сама Бастинда говорила»"
+        },
+        {
+          "time": 160.06,
+          "src": "media/slides/ch11_020.webp",
+          "title": "Простой и точный вопрос Элли"
+        },
+        {
+          "time": 164.78,
+          "src": "media/slides/ch11_021.webp",
+          "title": "Небо не падает, и Фрегоза начинает смелеть"
+        },
+        {
+          "time": 173.82,
+          "src": "media/slides/ch11_022.webp",
+          "title": "Фрегоза подкрадывается к двери спальни и подслушивает"
+        },
+        {
+          "time": 179.1,
+          "src": "media/slides/ch11_023.webp",
+          "title": "Фрегоза прибегает с радостной вестью: у Бастинды нет волшебств"
+        },
+        {
+          "time": 191.42,
+          "src": "media/slides/ch11_024.webp",
+          "title": "В стране Мигунов закипает тайный заговор"
+        },
+        {
+          "time": 198.48,
+          "src": "media/slides/ch11_025.webp",
+          "title": "Власть страха и власть иллюзии"
+        },
+        {
+          "time": 209.0,
+          "src": "media/slides/ch11_026.webp",
+          "title": "Перелом начинает маленькая кухарка Фрегоза"
+        },
+        {
+          "time": 217.48,
+          "src": "media/slides/ch11_027.webp",
+          "title": "Бастинда мечтает завладеть серебряными башмачками"
+        },
+        {
+          "time": 225.06,
+          "src": "media/slides/ch11_028.webp",
+          "title": "Бастинда натягивает над полом тонкую верёвочку"
+        },
+        {
+          "time": 229.02,
+          "src": "media/slides/ch11_029.webp",
+          "title": "Элли спотыкается, и Бастинда захватывает правый башмачок"
+        },
+        {
+          "time": 237.86,
+          "src": "media/slides/ch11_030.webp",
+          "title": "Элли окатывает Бастинду водой из ведра (1/4)"
+        },
+        {
+          "time": 244.12,
+          "src": "media/slides/ch11_031.webp",
+          "title": "От Бастинды валит пар, она начинает таять (2/4)"
+        },
+        {
+          "time": 250.42,
+          "src": "media/slides/ch11_032.webp",
+          "title": "«Пятьсот лет я не умывалась!» — Бастинда оседает (3/4)"
+        },
+        {
+          "time": 256.58,
+          "src": "media/slides/ch11_033.webp",
+          "title": "Бастинда тает в грязную лужицу (4/4)"
+        },
+        {
+          "time": 266.9,
+          "src": "media/slides/ch11_034.webp",
+          "title": "Восторженный Тотошка у лужицы, оставшейся от Бастинды"
+        },
+        {
+          "time": 278.22,
+          "src": "media/slides/ch11_035.webp",
+          "title": "Тихий ответ Элли: она бы не смогла облить её нарочно"
+        },
+        {
+          "time": 288.26,
+          "src": "media/slides/ch11_036.webp",
+          "title": "Два случая: домик в Голубой стране и ведро воды на кухне"
+        },
+        {
+          "time": 302.2,
+          "src": "media/slides/ch11_037.webp",
+          "title": "Элли у окна освобождённого Фиолетового дворца"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c12_s11_0",
+          "shortsCode": "Круг 12",
+          "time": 197.19,
+          "question": "Чем власть злой Бастинды технически отличается от власти мудрого Гудвина?",
+          "anchor": "Остановимся на минуту. «Откуда вы это знаете? — Да нам",
+          "shortSrc": "media/shorts/circle_12.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c13_s11_1",
+          "shortsCode": "Круг 13",
+          "time": 287.95,
+          "question": "Почему добрая Элли убивает двух волшебниц подряд и не считает себя виновной?",
+          "anchor": "Задумаемся над этим. Элли уже во второй раз становится причиной",
+          "shortSrc": "media/shorts/circle_13.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch12",
+      "number": 12,
+      "title": "Раздел 12. Возвращение друзей и полёт к Гудвину",
+      "shortTitle": "Возвращение друзей и полёт к Гудвину",
+      "duration": 289.83,
+      "audio": "media/chapters/ch12.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch12_001.webp",
+          "title": "Элли открывает клетку и освобождает Льва"
+        },
+        {
+          "time": 5.2,
+          "src": "media/slides/ch12_002.webp",
+          "title": "Элли объявляет Мигунам, что они свободны"
+        },
+        {
+          "time": 11.08,
+          "src": "media/slides/ch12_003.webp",
+          "title": "Ликующие Мигуны радостно подмигивают друг другу"
+        },
+        {
+          "time": 17.62,
+          "src": "media/slides/ch12_004.webp",
+          "title": "Поисковый отряд отправляется в горы за друзьями"
+        },
+        {
+          "time": 24.22,
+          "src": "media/slides/ch12_005.webp",
+          "title": "Разбитого Дровосека вытаскивают из ущелья"
+        },
+        {
+          "time": 29.5,
+          "src": "media/slides/ch12_006.webp",
+          "title": "Одежду и голову Страшилы находят на вершине горы"
+        },
+        {
+          "time": 34.72,
+          "src": "media/slides/ch12_007.webp",
+          "title": "Костюм Страшилы чинят и набивают свежей соломой"
+        },
+        {
+          "time": 40.9,
+          "src": "media/slides/ch12_008.webp",
+          "title": "Выгоревшее лицо Страшилы: он не может видеть и говорить"
+        },
+        {
+          "time": 45.78,
+          "src": "media/slides/ch12_009.webp",
+          "title": "Элли рисует Страшиле глаза и рот красками"
+        },
+        {
+          "time": 50.52,
+          "src": "media/slides/ch12_010.webp",
+          "title": "Оживший Страшила весело подмигивает и тараторит"
+        },
+        {
+          "time": 62.78,
+          "src": "media/slides/ch12_011.webp",
+          "title": "Мастер Лестар берётся восстановить Железного Дровосека"
+        },
+        {
+          "time": 69.58,
+          "src": "media/slides/ch12_012.webp",
+          "title": "Три дня и четыре ночи кипит работа в мастерской"
+        },
+        {
+          "time": 76.6,
+          "src": "media/slides/ch12_013.webp",
+          "title": "Обновлённый Дровосек с золотым топорищем предстаёт перед друзьями"
+        },
+        {
+          "time": 87.28,
+          "src": "media/slides/ch12_014.webp",
+          "title": "Слёзы радости Дровосека и лиловое полотенце"
+        },
+        {
+          "time": 95.1,
+          "src": "media/slides/ch12_015.webp",
+          "title": "Весёлый пир в честь «феи Спасительной Воды»"
+        },
+        {
+          "time": 103.42,
+          "src": "media/slides/ch12_016.webp",
+          "title": "Три седобородых старика просят Дровосека стать правителем"
+        },
+        {
+          "time": 115.0,
+          "src": "media/slides/ch12_017.webp",
+          "title": "Железный Дровосек слушает доводы старейшин"
+        },
+        {
+          "time": 119.72,
+          "src": "media/slides/ch12_018.webp",
+          "title": "«Нам нужен государь, который защитит нас от врагов»"
+        },
+        {
+          "time": 127.62,
+          "src": "media/slides/ch12_019.webp",
+          "title": "Страх перед новой волшебницей и поиск «удобного государя»"
+        },
+        {
+          "time": 134.86,
+          "src": "media/slides/ch12_020.webp",
+          "title": "«Он не ест, не пьёт, и мы уже умеем его чинить»"
+        },
+        {
+          "time": 144.32,
+          "src": "media/slides/ch12_021.webp",
+          "title": "Дровосек обещает подумать, когда получит сердце"
+        },
+        {
+          "time": 150.14,
+          "src": "media/slides/ch12_022.webp",
+          "title": "Подарки Мигунов: алмазный браслет и золотая маслёнка"
+        },
+        {
+          "time": 158.0,
+          "src": "media/slides/ch12_023.webp",
+          "title": "Трость с бубенчиками Страшиле и золотые ошейники Льву и Тотошке"
+        },
+        {
+          "time": 165.58,
+          "src": "media/slides/ch12_024.webp",
+          "title": "Мастер Лестар убеждает Льва, что все цари носят золотые ошейники"
+        },
+        {
+          "time": 174.52,
+          "src": "media/slides/ch12_025.webp",
+          "title": "Воспоминание: Жевуны просили Элли стать их повелительницей"
+        },
+        {
+          "time": 182.86,
+          "src": "media/slides/ch12_026.webp",
+          "title": "Почему освобождённые народы ищут нового хозяина"
+        },
+        {
+          "time": 194.82,
+          "src": "media/slides/ch12_027.webp",
+          "title": "Элли случайно прихватывает красивую Золотую Шапку"
+        },
+        {
+          "time": 201.36,
+          "src": "media/slides/ch12_028.webp",
+          "title": "Друзья заблудились в горах на пути на запад"
+        },
+        {
+          "time": 206.56,
+          "src": "media/slides/ch12_029.webp",
+          "title": "Элли трижды дует в серебряный свисточек"
+        },
+        {
+          "time": 211.0,
+          "src": "media/slides/ch12_030.webp",
+          "title": "Из травы выбегает королева полевых мышей Рамина"
+        },
+        {
+          "time": 214.64,
+          "src": "media/slides/ch12_031.webp",
+          "title": "Рамина открывает тайну Золотой Шапки"
+        },
+        {
+          "time": 224.84,
+          "src": "media/slides/ch12_032.webp",
+          "title": "Элли вызывает стаю Летучих Обезьян"
+        },
+        {
+          "time": 231.22,
+          "src": "media/slides/ch12_033.webp",
+          "title": "Летучие Обезьяны несут друзей по воздуху к Изумрудному городу"
+        },
+        {
+          "time": 240.92,
+          "src": "media/slides/ch12_034.webp",
+          "title": "В полёте Уорра рассказывает грустную историю Золотой Шапки"
+        },
+        {
+          "time": 250.22,
+          "src": "media/slides/ch12_035.webp",
+          "title": "Вековое проклятие Золотой Шапки"
+        },
+        {
+          "time": 263.3,
+          "src": "media/slides/ch12_036.webp",
+          "title": "Власть над чужой волей и сочувствие Элли"
+        },
+        {
+          "time": 274.82,
+          "src": "media/slides/ch12_037.webp",
+          "title": "Фарамант кланяется Элли и снова запирает зелёные очки"
+        },
+        {
+          "time": 286.1,
+          "src": "media/slides/ch12_038.webp",
+          "title": "Вокруг снова сияет мягкий зелёный свет Изумрудного города"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c05_s12_0",
+          "shortsCode": "Круг 5",
+          "time": 172.2,
+          "question": "Почему Жевуны после освобождения сразу просят Элли стать их новой повелительницей?",
+          "anchor": "Остановимся на секунду. Жевуны после гибели Гингемы сразу просили Элли",
+          "shortSrc": "media/shorts/circle_05.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c18_s12_1",
+          "shortsCode": "Круг 18",
+          "time": 263.3,
+          "question": "Почему Стелла возвращает Золотую Шапку Летучим Обезьянам, а не оставляет её себе?",
+          "anchor": "Запомним эту историю о вечном плене Летучих Обезьян. Вопрос о",
+          "shortSrc": "media/shorts/circle_18.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch13",
+      "number": 13,
+      "title": "Раздел 13. Разоблачение Великого и Ужасного",
+      "shortTitle": "Разоблачение Великого и Ужасного",
+      "duration": 328.56,
+      "audio": "media/chapters/ch13.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch13_001.webp",
+          "title": "Путники возвращаются во дворец к Дин Гиору"
+        },
+        {
+          "time": 6.2,
+          "src": "media/slides/ch13_002.webp",
+          "title": "Дин Гиор у безмолвных дверей тронного зала"
+        },
+        {
+          "time": 14.5,
+          "src": "media/slides/ch13_003.webp",
+          "title": "Разгневанный Страшила грозит Золотой Шапкой"
+        },
+        {
+          "time": 22.7,
+          "src": "media/slides/ch13_004.webp",
+          "title": "Дин Гиор шепчет Элли о страхе Гудвина"
+        },
+        {
+          "time": 31.5,
+          "src": "media/slides/ch13_005.webp",
+          "title": "Друзья входят в пустой тронный зал"
+        },
+        {
+          "time": 37.2,
+          "src": "media/slides/ch13_006.webp",
+          "title": "Громовой голос в пустом тронном зале"
+        },
+        {
+          "time": 45.0,
+          "src": "media/slides/ch13_007.webp",
+          "title": "Невидимое присутствие над пустым троном"
+        },
+        {
+          "time": 51.5,
+          "src": "media/slides/ch13_008.webp",
+          "title": "Спокойные Железный Дровосек и Тотошка"
+        },
+        {
+          "time": 56.0,
+          "src": "media/slides/ch13_009.webp",
+          "title": "Страх друзей и бесстрашие Дровосека и Тотошки"
+        },
+        {
+          "time": 64.6,
+          "src": "media/slides/ch13_010.webp",
+          "title": "Элли требует исполнения обещаний у пустого трона"
+        },
+        {
+          "time": 76.7,
+          "src": "media/slides/ch13_011.webp",
+          "title": "Грозный рёв Льва сотрясает тронный зал"
+        },
+        {
+          "time": 85.6,
+          "src": "media/slides/ch13_012.webp",
+          "title": "Тотошка бросается за зелёную ширму (1 из 4)"
+        },
+        {
+          "time": 95.1,
+          "src": "media/slides/ch13_013.webp",
+          "title": "Из-за ширмы выскакивает маленький старичок (2 из 4)"
+        },
+        {
+          "time": 102.9,
+          "src": "media/slides/ch13_014.webp",
+          "title": "Старичок отмахивается от Тотошки рупором (3 из 4)"
+        },
+        {
+          "time": 108.8,
+          "src": "media/slides/ch13_015.webp",
+          "title": "Суровый Железный Дровосек с топором (4 из 4)"
+        },
+        {
+          "time": 114.5,
+          "src": "media/slides/ch13_016.webp",
+          "title": "Маленький Гудвин просит не трогать его"
+        },
+        {
+          "time": 123.3,
+          "src": "media/slides/ch13_017.webp",
+          "title": "Тотошка у поваленной зелёной ширмы"
+        },
+        {
+          "time": 137.1,
+          "src": "media/slides/ch13_018.webp",
+          "title": "Гудвин признаётся что он обыкновенный человек"
+        },
+        {
+          "time": 151.7,
+          "src": "media/slides/ch13_019.webp",
+          "title": "Страшила называет Гудвина обманщиком"
+        },
+        {
+          "time": 161.6,
+          "src": "media/slides/ch13_020.webp",
+          "title": "Гудвин вздыхает о годах одинокого затворничества"
+        },
+        {
+          "time": 171.1,
+          "src": "media/slides/ch13_021.webp",
+          "title": "Потайная кладовая с картонными масками и чучелами"
+        },
+        {
+          "time": 181.4,
+          "src": "media/slides/ch13_022.webp",
+          "title": "Огненный Шар из ваты и склянка со спиртом"
+        },
+        {
+          "time": 185.5,
+          "src": "media/slides/ch13_023.webp",
+          "title": "Ниточки и театральные механизмы за ширмой"
+        },
+        {
+          "time": 192.5,
+          "src": "media/slides/ch13_024.webp",
+          "title": "Гудвин дёргает ниточки глаз картонной головы"
+        },
+        {
+          "time": 202.3,
+          "src": "media/slides/ch13_025.webp",
+          "title": "Страх посетителей скрывает недостатки подделки"
+        },
+        {
+          "time": 211.3,
+          "src": "media/slides/ch13_026.webp",
+          "title": "Сначала было стыдно а потом привык"
+        },
+        {
+          "time": 219.3,
+          "src": "media/slides/ch13_027.webp",
+          "title": "Пустой трон и театральные маски Гудвина"
+        },
+        {
+          "time": 234.2,
+          "src": "media/slides/ch13_028.webp",
+          "title": "Джеймс Гудвин рассказывает о своей родине в Канзасе"
+        },
+        {
+          "time": 242.0,
+          "src": "media/slides/ch13_029.webp",
+          "title": "Молодость Гудвина актёр и воздухоплаватель на ярмарке"
+        },
+        {
+          "time": 249.6,
+          "src": "media/slides/ch13_030.webp",
+          "title": "Оборвавшийся шар несётся бурей через горы и пустыню"
+        },
+        {
+          "time": 256.9,
+          "src": "media/slides/ch13_031.webp",
+          "title": "Народ встречает спустившегося с неба Гудвина"
+        },
+        {
+          "time": 264.9,
+          "src": "media/slides/ch13_032.webp",
+          "title": "Строительство Изумрудного города и указ о зелёных очках"
+        },
+        {
+          "time": 272.2,
+          "src": "media/slides/ch13_033.webp",
+          "title": "Белый мрамор простое стекло и настоящие изумруды на башнях"
+        },
+        {
+          "time": 281.4,
+          "src": "media/slides/ch13_034.webp",
+          "title": "Гудвин запирается во дворце на долгие годы"
+        },
+        {
+          "time": 287.1,
+          "src": "media/slides/ch13_035.webp",
+          "title": "Летучие Обезьяны Бастинды разбивают войско Гудвина"
+        },
+        {
+          "time": 297.5,
+          "src": "media/slides/ch13_036.webp",
+          "title": "Серьёзный взгляд Элли на Гудвина"
+        },
+        {
+          "time": 302.5,
+          "src": "media/slides/ch13_037.webp",
+          "title": "Я не плохой человек но очень плохой волшебник"
+        },
+        {
+          "time": 313.2,
+          "src": "media/slides/ch13_038.webp",
+          "title": "Пленник собственного дворца в Изумрудном городе"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c08_s13_0",
+          "shortsCode": "Круг 8",
+          "time": 123.09,
+          "question": "Почему именно Тотошка ничего не просит у Гудвина и первым срывает с него ширму?",
+          "anchor": "Остановимся на секунду. Почему из всей компании именно маленький Тотошка,",
+          "shortSrc": "media/shorts/circle_08.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c11_s13_1",
+          "shortsCode": "Круг 11",
+          "time": 220.31,
+          "question": "Почему Гудвин меняет маски и говорит, что его главное оружие — страх?",
+          "anchor": "Запомните оба эти признания: про испуг, который закрывает глаза на",
+          "shortSrc": "media/shorts/circle_11.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c14_s13_2",
+          "shortsCode": "Круг 14",
+          "time": 313.59,
+          "question": "«Я не плохой человек, но плохой волшебник»: что сказать в защиту Гудвина?",
+          "anchor": "Вот здесь стоит задуматься и выслушать другую сторону. Что можно",
+          "shortSrc": "media/shorts/circle_14.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch14",
+      "number": 14,
+      "title": "Раздел 14. Отруби, шёлковое сердце, квас и шар",
+      "shortTitle": "Отруби, шёлковое сердце, квас и шар",
+      "duration": 312.18,
+      "audio": "media/chapters/ch14.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch14_001.webp",
+          "title": "Тревожные друзья спрашивают о своих желаниях"
+        },
+        {
+          "time": 6.5,
+          "src": "media/slides/ch14_002.webp",
+          "title": "Разоблачённый Гудвин впервые говорит чистую правду"
+        },
+        {
+          "time": 11.6,
+          "src": "media/slides/ch14_003.webp",
+          "title": "Гудвин объясняет Страшиле что тот уже умён"
+        },
+        {
+          "time": 20.1,
+          "src": "media/slides/ch14_004.webp",
+          "title": "Гудвин говорит Льву о подлинной смелости"
+        },
+        {
+          "time": 33.2,
+          "src": "media/slides/ch14_005.webp",
+          "title": "Гудвин предупреждает Дровосека о бремени сердца"
+        },
+        {
+          "time": 40.1,
+          "src": "media/slides/ch14_006.webp",
+          "title": "Друзья не хотят слышать честную правду Гудвина"
+        },
+        {
+          "time": 51.8,
+          "src": "media/slides/ch14_007.webp",
+          "title": "Страшила упрямо настаивает на мозгах"
+        },
+        {
+          "time": 57.6,
+          "src": "media/slides/ch14_008.webp",
+          "title": "Лев просит смелость чтобы ничего не бояться"
+        },
+        {
+          "time": 62.7,
+          "src": "media/slides/ch14_009.webp",
+          "title": "Железный Дровосек решительно просит сердце"
+        },
+        {
+          "time": 69.2,
+          "src": "media/slides/ch14_010.webp",
+          "title": "Лукавая улыбка Гудвина и клятва хранить тайну"
+        },
+        {
+          "time": 81.7,
+          "src": "media/slides/ch14_011.webp",
+          "title": "Гудвин набивает голову Страшилы отрубями и иголками"
+        },
+        {
+          "time": 90.0,
+          "src": "media/slides/ch14_012.webp",
+          "title": "Гордый Страшила с иголками торчащими из головы"
+        },
+        {
+          "time": 99.3,
+          "src": "media/slides/ch14_013.webp",
+          "title": "Лев восхищается остротой ума Страшилы"
+        },
+        {
+          "time": 103.4,
+          "src": "media/slides/ch14_014.webp",
+          "title": "Гудвин вставляет шёлковое сердце в грудь Дровосека"
+        },
+        {
+          "time": 113.4,
+          "src": "media/slides/ch14_015.webp",
+          "title": "Ликующий Железный Дровосек с новым сердцем"
+        },
+        {
+          "time": 122.1,
+          "src": "media/slides/ch14_016.webp",
+          "title": "Гудвин наливает Льву шипучий квас на золотое блюдо"
+        },
+        {
+          "time": 132.4,
+          "src": "media/slides/ch14_017.webp",
+          "title": "Лев вылизывает блюдо и восторженно ревёт"
+        },
+        {
+          "time": 141.2,
+          "src": "media/slides/ch14_018.webp",
+          "title": "Страшила погружён в великие мысли"
+        },
+        {
+          "time": 148.2,
+          "src": "media/slides/ch14_019.webp",
+          "title": "Дровосек слушает грудь а Лев хвалится смелостью"
+        },
+        {
+          "time": 155.2,
+          "src": "media/slides/ch14_020.webp",
+          "title": "Дровосек тревожится о безрассудстве Льва"
+        },
+        {
+          "time": 159.3,
+          "src": "media/slides/ch14_021.webp",
+          "title": "Отруби шёлковое сердце и золотое блюдо с квасом"
+        },
+        {
+          "time": 179.4,
+          "src": "media/slides/ch14_022.webp",
+          "title": "Разум сердце и смелость внутри самих героев"
+        },
+        {
+          "time": 191.4,
+          "src": "media/slides/ch14_023.webp",
+          "title": "Одинокая Элли тоскует по Канзасу у окна"
+        },
+        {
+          "time": 195.7,
+          "src": "media/slides/ch14_024.webp",
+          "title": "Гудвин объявляет Элли о совместном полёте в Канзас"
+        },
+        {
+          "time": 205.6,
+          "src": "media/slides/ch14_025.webp",
+          "title": "Гудвин латает старый воздушный шар и наполняет его газом"
+        },
+        {
+          "time": 211.0,
+          "src": "media/slides/ch14_026.webp",
+          "title": "Огромная толпа на дворцовой площади перед полётом"
+        },
+        {
+          "time": 216.0,
+          "src": "media/slides/ch14_027.webp",
+          "title": "Гудвин в корзине шара произносит прощальную речь"
+        },
+        {
+          "time": 225.9,
+          "src": "media/slides/ch14_028.webp",
+          "title": "Прощальный наказ Гудвина не снимать зелёные очки"
+        },
+        {
+          "time": 234.9,
+          "src": "media/slides/ch14_029.webp",
+          "title": "Гудвин назначает правителем Страшилу Мудрого"
+        },
+        {
+          "time": 241.0,
+          "src": "media/slides/ch14_030.webp",
+          "title": "Восторг толпы и мрачные завистники в тени"
+        },
+        {
+          "time": 249.2,
+          "src": "media/slides/ch14_031.webp",
+          "title": "Элли нежно прощается с друзьями у корзины (1 из 3)"
+        },
+        {
+          "time": 255.1,
+          "src": "media/slides/ch14_032.webp",
+          "title": "Вихрь обрывает верёвку и шар взмывает в небо (2 из 3)"
+        },
+        {
+          "time": 261.2,
+          "src": "media/slides/ch14_033.webp",
+          "title": "Элли в отчаянии кричит улетающему шару (3 из 3)"
+        },
+        {
+          "time": 267.8,
+          "src": "media/slides/ch14_034.webp",
+          "title": "Солнечное затмение над башнями Изумрудного города"
+        },
+        {
+          "time": 271.1,
+          "src": "media/slides/ch14_035.webp",
+          "title": "Горожане верят что Гудвин спустился на Солнце"
+        },
+        {
+          "time": 281.8,
+          "src": "media/slides/ch14_036.webp",
+          "title": "Горожане гордятся правителем набитым соломой"
+        },
+        {
+          "time": 289.5,
+          "src": "media/slides/ch14_037.webp",
+          "title": "Рыдающая Элли возвращается во дворец без надежды"
+        },
+        {
+          "time": 295.4,
+          "src": "media/slides/ch14_038.webp",
+          "title": "Зелёные очки на замочке и тень затмения над городом"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c15_s14_0",
+          "shortsCode": "Круг 15",
+          "time": 157.18,
+          "question": "Почему герои, узнав, что Гудвин обманщик, всё равно требуют от него мозги, сердце и смелость?",
+          "anchor": "Остановимся на минуту. В отрубях, шёлке и квасе с валерьянкой",
+          "shortSrc": "media/shorts/circle_15.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c16_s14_1",
+          "shortsCode": "Круг 16",
+          "time": 157.19,
+          "question": "Почему даже настоящий волшебник не может подарить человеку субъектность извне?",
+          "anchor": "Остановимся на минуту. В отрубях, шёлке и квасе с валерьянкой",
+          "shortSrc": "media/shorts/circle_16.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c17_s14_2",
+          "shortsCode": "Круг 17",
+          "time": 293.42,
+          "question": "Почему Гудвин улетая запрещает снимать очки — и почему народ обожествляет его после затмения?",
+          "anchor": "Задумаемся над этой развязкой. Почему даже улетая навсегда, Гудвин запрещает",
+          "shortSrc": "media/shorts/circle_17.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch15",
+      "number": 15,
+      "title": "Раздел 15. Снова в путь и наводнение",
+      "shortTitle": "Снова в путь и наводнение",
+      "duration": 349.29,
+      "audio": "media/chapters/ch15.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch15_001.webp",
+          "title": "Безутешная Элли плачет после отлёта Гудвина"
+        },
+        {
+          "time": 4.3,
+          "src": "media/slides/ch15_002.webp",
+          "title": "Смущённый Железный Дровосек приходит к Элли"
+        },
+        {
+          "time": 11.3,
+          "src": "media/slides/ch15_003.webp",
+          "title": "Элли заботливо вытирает слёзы Железного Дровосека"
+        },
+        {
+          "time": 18.7,
+          "src": "media/slides/ch15_004.webp",
+          "title": "Страшила важно восседает на мраморном троне"
+        },
+        {
+          "time": 32.3,
+          "src": "media/slides/ch15_005.webp",
+          "title": "Самодовольный Страшила хвалится своей судьбой"
+        },
+        {
+          "time": 37.6,
+          "src": "media/slides/ch15_006.webp",
+          "title": "Тотошка осаждает зазнавшегося Страшилу"
+        },
+        {
+          "time": 50.0,
+          "src": "media/slides/ch15_007.webp",
+          "title": "Страшила усердно думает и иголки лезут из головы"
+        },
+        {
+          "time": 62.7,
+          "src": "media/slides/ch15_008.webp",
+          "title": "Элли в Золотой Шапке просит Уорру перенести её в Канзас"
+        },
+        {
+          "time": 69.6,
+          "src": "media/slides/ch15_009.webp",
+          "title": "Уорра объясняет границы Волшебной страны"
+        },
+        {
+          "time": 77.5,
+          "src": "media/slides/ch15_010.webp",
+          "title": "Дин Гиор советует идти к доброй волшебнице Стелле"
+        },
+        {
+          "time": 88.8,
+          "src": "media/slides/ch15_011.webp",
+          "title": "Лев и Дровосек сразу вызываются идти с Элли"
+        },
+        {
+          "time": 98.2,
+          "src": "media/slides/ch15_012.webp",
+          "title": "Страшила встаёт с мраморного трона"
+        },
+        {
+          "time": 104.5,
+          "src": "media/slides/ch15_013.webp",
+          "title": "Все изумлены что Страшила тоже идёт в поход"
+        },
+        {
+          "time": 112.5,
+          "src": "media/slides/ch15_014.webp",
+          "title": "Благодарный Страшила не оставит Элли в беде"
+        },
+        {
+          "time": 125.2,
+          "src": "media/slides/ch15_015.webp",
+          "title": "Дин Гиор торжественно заступает на трон"
+        },
+        {
+          "time": 131.0,
+          "src": "media/slides/ch15_016.webp",
+          "title": "Фарамант снимает зелёные очки у ворот города"
+        },
+        {
+          "time": 134.8,
+          "src": "media/slides/ch15_017.webp",
+          "title": "Путники оглядываются на далёкие башни города"
+        },
+        {
+          "time": 139.7,
+          "src": "media/slides/ch15_018.webp",
+          "title": "Дровосек и Страшила с теплом вспоминают Гудвина"
+        },
+        {
+          "time": 148.4,
+          "src": "media/slides/ch15_019.webp",
+          "title": "Задумчивая Элли не винит Гудвина"
+        },
+        {
+          "time": 152.8,
+          "src": "media/slides/ch15_020.webp",
+          "title": "Настоящая дружба на дороге на юг"
+        },
+        {
+          "time": 170.8,
+          "src": "media/slides/ch15_021.webp",
+          "title": "Широкая Большая река преграждает путь"
+        },
+        {
+          "time": 175.6,
+          "src": "media/slides/ch15_022.webp",
+          "title": "Дровосек строит бревенчатый плот у реки"
+        },
+        {
+          "time": 181.4,
+          "src": "media/slides/ch15_023.webp",
+          "title": "Ночлег на унылом низком острове посреди реки"
+        },
+        {
+          "time": 188.4,
+          "src": "media/slides/ch15_024.webp",
+          "title": "Рукопись и набросок речной бури на рабочем столе"
+        },
+        {
+          "time": 195.0,
+          "src": "media/slides/ch15_025.webp",
+          "title": "Страшная ночная гроза над речным островом (1 из 6)"
+        },
+        {
+          "time": 198.7,
+          "src": "media/slides/ch15_026.webp",
+          "title": "Вихрь срывает Золотую Шапку с головы Элли (2 из 6)"
+        },
+        {
+          "time": 207.8,
+          "src": "media/slides/ch15_027.webp",
+          "title": "Лев укрывает Элли и Тотошку от ливня как шалашом (3 из 6)"
+        },
+        {
+          "time": 214.8,
+          "src": "media/slides/ch15_028.webp",
+          "title": "Дровосек под ливнем и ворчащий Страшила (4 из 6)"
+        },
+        {
+          "time": 224.8,
+          "src": "media/slides/ch15_029.webp",
+          "title": "Волны заливают остров и Дровосек стоит как скала (5 из 6)"
+        },
+        {
+          "time": 234.2,
+          "src": "media/slides/ch15_030.webp",
+          "title": "Бурные волны накрывают друзей с головой (6 из 6)"
+        },
+        {
+          "time": 241.6,
+          "src": "media/slides/ch15_031.webp",
+          "title": "Лев плывёт сквозь бурный поток с Элли на спине"
+        },
+        {
+          "time": 248.3,
+          "src": "media/slides/ch15_032.webp",
+          "title": "Рёв Льва в тумане и эхо высокого берега"
+        },
+        {
+          "time": 259.8,
+          "src": "media/slides/ch15_033.webp",
+          "title": "Лев на берегу согревает окоченевшую Элли"
+        },
+        {
+          "time": 266.7,
+          "src": "media/slides/ch15_034.webp",
+          "title": "Волны уносят Страшилу вниз головой смывая лицо"
+        },
+        {
+          "time": 280.2,
+          "src": "media/slides/ch15_035.webp",
+          "title": "Железный Дровосек скрывается под мутной водой"
+        },
+        {
+          "time": 284.5,
+          "src": "media/slides/ch15_036.webp",
+          "title": "Друзья откапывают и смазывают заржавевшего Дровосека"
+        },
+        {
+          "time": 296.7,
+          "src": "media/slides/ch15_037.webp",
+          "title": "Тотошка находит Золотую Шапку в водорослях"
+        },
+        {
+          "time": 301.0,
+          "src": "media/slides/ch15_038.webp",
+          "title": "Друзья находят в кустах безликого Страшилу"
+        },
+        {
+          "time": 306.3,
+          "src": "media/slides/ch15_039.webp",
+          "title": "Сушка соломы и бережное отношение к голове Страшилы"
+        },
+        {
+          "time": 314.5,
+          "src": "media/slides/ch15_040.webp",
+          "title": "Элли заново рисует лицо Страшиле и он поёт"
+        },
+        {
+          "time": 327.0,
+          "src": "media/slides/ch15_041.webp",
+          "title": "Бережная доброта Элли к вере друга"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c09_s15_0",
+          "shortsCode": "Круг 9",
+          "time": 153.35,
+          "question": "Является ли дружба в пути сделкой — и когда другой перестаёт быть средством?",
+          "anchor": "Задумаемся на секунду. Их желания исполнены, Страшила сидит на троне",
+          "shortSrc": "media/shorts/circle_09.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c15_s15_1",
+          "shortsCode": "Круг 15",
+          "time": 327.67,
+          "question": "Почему герои, узнав, что Гудвин обманщик, всё равно требуют от него мозги, сердце и смелость?",
+          "anchor": "Мелочь, но не пропустите её. Элли знает, что в голове",
+          "shortSrc": "media/shorts/circle_15.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch16",
+      "number": 16,
+      "title": "Раздел 16. Царь зверей и гора Марранов",
+      "shortTitle": "Царь зверей и гора Марранов",
+      "duration": 351.51,
+      "audio": "media/chapters/ch16.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch16_001.webp",
+          "title": "Путники входят в огромный тенистый дремучий лес"
+        },
+        {
+          "time": 9.2,
+          "src": "media/slides/ch16_002.webp",
+          "title": "Лев в восторге от мягкого мха а Страшила хмурится"
+        },
+        {
+          "time": 20.8,
+          "src": "media/slides/ch16_003.webp",
+          "title": "Уверенный Лев успокаивает Элли в чаще леса"
+        },
+        {
+          "time": 32.3,
+          "src": "media/slides/ch16_004.webp",
+          "title": "Огромная поляна с тысячами лесных зверей"
+        },
+        {
+          "time": 43.4,
+          "src": "media/slides/ch16_005.webp",
+          "title": "Большой Тигр низко кланяется царю зверей"
+        },
+        {
+          "time": 54.6,
+          "src": "media/slides/ch16_006.webp",
+          "title": "Страшный огромный Паук среди поваленных деревьев"
+        },
+        {
+          "time": 65.8,
+          "src": "media/slides/ch16_007.webp",
+          "title": "Спокойный и рассудительный взгляд Льва"
+        },
+        {
+          "time": 70.5,
+          "src": "media/slides/ch16_008.webp",
+          "title": "Лев спокойно ставит условие зверям"
+        },
+        {
+          "time": 85.0,
+          "src": "media/slides/ch16_009.webp",
+          "title": "Звериное сборище дружно ревёт в знак согласия"
+        },
+        {
+          "time": 88.6,
+          "src": "media/slides/ch16_010.webp",
+          "title": "Лев один крадётся к логову спящего Паука (1 из 4)"
+        },
+        {
+          "time": 95.3,
+          "src": "media/slides/ch16_011.webp",
+          "title": "Лев высматривает длинную тонкую шею Паука (2 из 4)"
+        },
+        {
+          "time": 106.3,
+          "src": "media/slides/ch16_012.webp",
+          "title": "Точный прыжок Льва и сокрушительный удар лапой (3 из 4)"
+        },
+        {
+          "time": 116.3,
+          "src": "media/slides/ch16_013.webp",
+          "title": "Поверженный Паук затихает на земле (4 из 4)"
+        },
+        {
+          "time": 119.6,
+          "src": "media/slides/ch16_014.webp",
+          "title": "Звери клянутся в верности новому царю Льву"
+        },
+        {
+          "time": 131.4,
+          "src": "media/slides/ch16_015.webp",
+          "title": "Царь зверей в золотых лучах древнего леса"
+        },
+        {
+          "time": 153.8,
+          "src": "media/slides/ch16_016.webp",
+          "title": "Круглая скалистая гора преграждает путь за лесом"
+        },
+        {
+          "time": 159.8,
+          "src": "media/slides/ch16_017.webp",
+          "title": "Из-за скалы выскакивает большеголовый Марран (1 из 4)"
+        },
+        {
+          "time": 172.1,
+          "src": "media/slides/ch16_018.webp",
+          "title": "Прыгун с лёту сбивает Страшилу вниз по склону (2 из 4)"
+        },
+        {
+          "time": 177.6,
+          "src": "media/slides/ch16_019.webp",
+          "title": "Сотни хохочущих Прыгунов выскакивают из-за скал (3 из 4)"
+        },
+        {
+          "time": 184.0,
+          "src": "media/slides/ch16_020.webp",
+          "title": "Прыгуны сбивают Льва с горы и он катится вниз (4 из 4)"
+        },
+        {
+          "time": 193.7,
+          "src": "media/slides/ch16_021.webp",
+          "title": "Элли со слезами удерживает Дровосека от боя"
+        },
+        {
+          "time": 197.9,
+          "src": "media/slides/ch16_022.webp",
+          "title": "Элли вздыхает глядя на Золотую Шапку"
+        },
+        {
+          "time": 210.2,
+          "src": "media/slides/ch16_023.webp",
+          "title": "Тотошка и загоревшийся идеей Страшила"
+        },
+        {
+          "time": 218.1,
+          "src": "media/slides/ch16_024.webp",
+          "title": "Тотошка напоминает что Золотую Шапку можно передавать"
+        },
+        {
+          "time": 231.6,
+          "src": "media/slides/ch16_025.webp",
+          "title": "Страшила считает по пальцам девять приказов Обезьянам"
+        },
+        {
+          "time": 247.3,
+          "src": "media/slides/ch16_026.webp",
+          "title": "Обиженный Тотошка и смущённый Страшила"
+        },
+        {
+          "time": 255.5,
+          "src": "media/slides/ch16_027.webp",
+          "title": "Элли вызывает стаю Летучих Обезьян в последний раз"
+        },
+        {
+          "time": 260.7,
+          "src": "media/slides/ch16_028.webp",
+          "title": "Пролетая над горой Страшила дразнит Прыгунов"
+        },
+        {
+          "time": 266.7,
+          "src": "media/slides/ch16_029.webp",
+          "title": "Прибытие ко дворцу в ярко-розовой стране Болтунов"
+        },
+        {
+          "time": 275.9,
+          "src": "media/slides/ch16_030.webp",
+          "title": "Добрая волшебница Стелла на балконе Розового дворца"
+        },
+        {
+          "time": 282.7,
+          "src": "media/slides/ch16_031.webp",
+          "title": "Трудолюбивые Болтуны без умолку разговаривают"
+        },
+        {
+          "time": 288.6,
+          "src": "media/slides/ch16_032.webp",
+          "title": "Стелла пробует отучить Болтунов от болтовни"
+        },
+        {
+          "time": 294.7,
+          "src": "media/slides/ch16_033.webp",
+          "title": "Болтуны на площади оживлённо говорят жестами"
+        },
+        {
+          "time": 300.8,
+          "src": "media/slides/ch16_034.webp",
+          "title": "Стелла с улыбкой возвращает Болтунам голос"
+        },
+        {
+          "time": 305.8,
+          "src": "media/slides/ch16_035.webp",
+          "title": "Уорра дружески прощается с Элли перед дворцом"
+        },
+        {
+          "time": 314.9,
+          "src": "media/slides/ch16_036.webp",
+          "title": "Страшила грозит улетающим Обезьянам новым повелителем"
+        },
+        {
+          "time": 327.7,
+          "src": "media/slides/ch16_037.webp",
+          "title": "Соблазн власти Золотой Шапки и свобода в небе"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c15_s16_0",
+          "shortsCode": "Круг 15",
+          "time": 129.94,
+          "question": "Почему герои, узнав, что Гудвин обманщик, всё равно требуют от него мозги, сердце и смелость?",
+          "anchor": "Остановимся на секунду. Лев в бою с Пауком не просто",
+          "shortSrc": "media/shorts/circle_15.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c18_s16_1",
+          "shortsCode": "Круг 18",
+          "time": 326.6,
+          "question": "Почему Стелла возвращает Золотую Шапку Летучим Обезьянам, а не оставляет её себе?",
+          "anchor": "Вот здесь стоит прислушаться. Только что Страшила сам был бесправным",
+          "shortSrc": "media/shorts/circle_18.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch17",
+      "number": 17,
+      "title": "Раздел 17. Стелла, серебряные башмачки и дом",
+      "shortTitle": "Стелла, серебряные башмачки и дом",
+      "duration": 342.85,
+      "audio": "media/chapters/ch17.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch17_001.webp",
+          "title": "Вечно юная волшебница Стелла на розовом троне"
+        },
+        {
+          "time": 7.7,
+          "src": "media/slides/ch17_002.webp",
+          "title": "Стелла ласково выслушивает историю Элли"
+        },
+        {
+          "time": 14.2,
+          "src": "media/slides/ch17_003.webp",
+          "title": "Элли просит вернуть её в Канзас к папе и маме"
+        },
+        {
+          "time": 24.3,
+          "src": "media/slides/ch17_004.webp",
+          "title": "Стелла удивляется и показывает красоту своей страны"
+        },
+        {
+          "time": 32.6,
+          "src": "media/slides/ch17_005.webp",
+          "title": "Элли горячо отвечает что Канзас её родина"
+        },
+        {
+          "time": 40.2,
+          "src": "media/slides/ch17_006.webp",
+          "title": "Две дороги дом детства и большой мир"
+        },
+        {
+          "time": 56.5,
+          "src": "media/slides/ch17_007.webp",
+          "title": "Элли смотрит вдаль к родной степи"
+        },
+        {
+          "time": 66.8,
+          "src": "media/slides/ch17_008.webp",
+          "title": "Элли передаёт Золотую Шапку волшебнице Стелле"
+        },
+        {
+          "time": 72.5,
+          "src": "media/slides/ch17_009.webp",
+          "title": "Друзья называют владения куда хотят вернуться"
+        },
+        {
+          "time": 83.1,
+          "src": "media/slides/ch17_010.webp",
+          "title": "Стелла обещает бережно доставить каждого друга домой"
+        },
+        {
+          "time": 93.5,
+          "src": "media/slides/ch17_011.webp",
+          "title": "Золотая Шапка в руках доброй Стеллы"
+        },
+        {
+          "time": 100.9,
+          "src": "media/slides/ch17_012.webp",
+          "title": "Стелла решает вернуть Золотую Шапку Летучим Обезьянам"
+        },
+        {
+          "time": 114.5,
+          "src": "media/slides/ch17_013.webp",
+          "title": "Свободные Летучие Обезьяны в розовом небе"
+        },
+        {
+          "time": 125.6,
+          "src": "media/slides/ch17_014.webp",
+          "title": "Стелла открывает Элли главную тайну"
+        },
+        {
+          "time": 132.5,
+          "src": "media/slides/ch17_015.webp",
+          "title": "Чудесная сила серебряных башмачков Элли"
+        },
+        {
+          "time": 138.3,
+          "src": "media/slides/ch17_016.webp",
+          "title": "Воспоминание домик-фургон и злая Гингема в первый день"
+        },
+        {
+          "time": 145.7,
+          "src": "media/slides/ch17_017.webp",
+          "title": "Восклицание Страшилы о его удивительных мозгах"
+        },
+        {
+          "time": 150.5,
+          "src": "media/slides/ch17_018.webp",
+          "title": "Железный Дровосек о своём любящем сердце"
+        },
+        {
+          "time": 155.7,
+          "src": "media/slides/ch17_019.webp",
+          "title": "Лев о своей обретённой смелости"
+        },
+        {
+          "time": 159.5,
+          "src": "media/slides/ch17_020.webp",
+          "title": "Элли с улыбкой отвечает что ни о чём не жалеет"
+        },
+        {
+          "time": 166.4,
+          "src": "media/slides/ch17_021.webp",
+          "title": "Ты научила нас самому дорогому на свете дружбе"
+        },
+        {
+          "time": 173.7,
+          "src": "media/slides/ch17_022.webp",
+          "title": "Дорога из жёлтого кирпича и путь который изменил друзей"
+        },
+        {
+          "time": 195.5,
+          "src": "media/slides/ch17_023.webp",
+          "title": "Прощание с друзьями и три удара серебряными каблучками (1 из 2)"
+        },
+        {
+          "time": 208.5,
+          "src": "media/slides/ch17_024.webp",
+          "title": "Сияющий вихрь и огненная дуга переносят Элли домой (2 из 2)"
+        },
+        {
+          "time": 218.1,
+          "src": "media/slides/ch17_025.webp",
+          "title": "Новый деревянный домик отца в родной канзасской степи"
+        },
+        {
+          "time": 223.1,
+          "src": "media/slides/ch17_026.webp",
+          "title": "Мать на крыльце и бегущий навстречу отец Джон"
+        },
+        {
+          "time": 228.3,
+          "src": "media/slides/ch17_027.webp",
+          "title": "Элли бежит по траве в одних чулках без башмачков"
+        },
+        {
+          "time": 232.4,
+          "src": "media/slides/ch17_028.webp",
+          "title": "Счастливое объятие Элли с отцом и матерью в Канзасе"
+        },
+        {
+          "time": 241.8,
+          "src": "media/slides/ch17_029.webp",
+          "title": "Тихая радость встречи на родном крыльце"
+        },
+        {
+          "time": 247.0,
+          "src": "media/slides/ch17_030.webp",
+          "title": "Плачущая от счастья Анна обнимает дочь"
+        },
+        {
+          "time": 251.6,
+          "src": "media/slides/ch17_031.webp",
+          "title": "Элли спрашивает папу ездил ли он на ярмарку"
+        },
+        {
+          "time": 261.0,
+          "src": "media/slides/ch17_032.webp",
+          "title": "Элли рассказывает родителям о своих волшебных друзьях"
+        },
+        {
+          "time": 268.0,
+          "src": "media/slides/ch17_033.webp",
+          "title": "Тотошка и соседский пёс Гектор становятся друзьями"
+        },
+        {
+          "time": 278.0,
+          "src": "media/slides/ch17_034.webp",
+          "title": "Фермер Джон везёт Элли на весёлую ярмарку и в цирк"
+        },
+        {
+          "time": 283.1,
+          "src": "media/slides/ch17_035.webp",
+          "title": "Неожиданная радостная встреча Элли с Гудвином в цирке"
+        },
+        {
+          "time": 288.6,
+          "src": "media/slides/ch17_036.webp",
+          "title": "Киноплёнка и кадр со сном из фильма 1939 года"
+        },
+        {
+          "time": 300.0,
+          "src": "media/slides/ch17_037.webp",
+          "title": "Стол художника и живая реальность Волшебной страны"
+        },
+        {
+          "time": 307.1,
+          "src": "media/slides/ch17_038.webp",
+          "title": "Сон или живая реальность волшебного пути"
+        },
+        {
+          "time": 318.0,
+          "src": "media/slides/ch17_039.webp",
+          "title": "Чудо живой встречи в обычном канзасском цирке"
+        },
+        {
+          "time": 328.5,
+          "src": "media/slides/ch17_040.webp",
+          "title": "Серебряные башмачки и дорога уходящая в золотой горизонт"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c19_s17_0",
+          "shortsCode": "Круг 19",
+          "time": 38.53,
+          "question": "Прав ли Салман Рушди: возвращение в Канзас — это победа или капитуляция перед серостью?",
+          "anchor": "Остановимся на секунду. Писатель Салман Рушди в знаменитом эссе девяносто",
+          "shortSrc": "media/shorts/circle_19.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c18_s17_1",
+          "shortsCode": "Круг 18",
+          "time": 114.67,
+          "question": "Почему Стелла возвращает Золотую Шапку Летучим Обезьянам, а не оставляет её себе?",
+          "anchor": "Помните круг номер восемнадцать? Стелла — единственная во всей книге,",
+          "shortSrc": "media/shorts/circle_18.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c20_s17_2",
+          "shortsCode": "Круг 20",
+          "time": 175.03,
+          "question": "Если серебряные башмачки могли вернуть Элли в первый день, не обманула ли её вся страна?",
+          "anchor": "Вот здесь мы подходим к самой глубине книги. Если серебряные",
+          "shortSrc": "media/shorts/circle_20.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c21_s17_3",
+          "shortsCode": "Круг 21",
+          "time": 306.37,
+          "question": "Что меняется, если Волшебная страна — это просто сон, как в фильме 1939 года?",
+          "anchor": "Три последних вопроса на дорогу. Первый: что меняется в смысле",
+          "shortSrc": "media/shorts/circle_21.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c22_s17_4",
+          "shortsCode": "Круг 22",
+          "time": 306.38,
+          "question": "Почему в Канзасе теряются башмачки и зачем Волков возвращает Элли живого Гудвина в цирке?",
+          "anchor": "Три последних вопроса на дорогу. Первый: что меняется в смысле",
+          "shortSrc": "media/shorts/circle_22.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c23_s17_5",
+          "shortsCode": "Круг 23",
+          "time": 306.39,
+          "question": "Практика: как снять свои «зелёные очки» и проверить «серебряные башмачки»?",
+          "anchor": "Три последних вопроса на дорогу. Первый: что меняется в смысле",
+          "shortSrc": "media/shorts/circle_23.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    }
+  ]
+}
